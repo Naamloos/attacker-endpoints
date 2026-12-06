@@ -5612,7 +5612,7 @@
     {
         "endpoint": "shell.php",
         "method": "GET",
-        "occurences": 773
+        "occurences": 774
     },
     {
         "endpoint": "access.php",
@@ -6042,12 +6042,12 @@
     {
         "endpoint": ".well-known\/security.txt",
         "method": "GET",
-        "occurences": 167
+        "occurences": 169
     },
     {
         "endpoint": "security.txt",
         "method": "GET",
-        "occurences": 106
+        "occurences": 108
     },
     {
         "endpoint": ".well-known\/trust.txt",
@@ -8402,7 +8402,7 @@
     {
         "endpoint": ".git\/config",
         "method": "GET",
-        "occurences": 1440
+        "occurences": 1441
     },
     {
         "endpoint": "wordpress",
@@ -9792,7 +9792,7 @@
     {
         "endpoint": ".git\/HEAD",
         "method": "GET",
-        "occurences": 477
+        "occurences": 478
     },
     {
         "endpoint": "database.sql",
@@ -24752,7 +24752,7 @@
     {
         "endpoint": "shell",
         "method": "GET",
-        "occurences": 75
+        "occurences": 76
     },
     {
         "endpoint": "rce.php",
@@ -47277,7 +47277,7 @@
     {
         "endpoint": "webshell.php",
         "method": "GET",
-        "occurences": 72
+        "occurences": 73
     },
     {
         "endpoint": "elfinder\/connectors\/php\/connector.php",
