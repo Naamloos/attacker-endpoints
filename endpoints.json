@@ -12,7 +12,7 @@
     {
         "endpoint": ".well-known\/discord",
         "method": "GET",
-        "occurences": 595
+        "occurences": 596
     },
     {
         "endpoint": "\/wordpress",
@@ -5467,7 +5467,7 @@
     {
         "endpoint": ".env",
         "method": "GET",
-        "occurences": 2619
+        "occurences": 2620
     },
     {
         "endpoint": "wp-content",
@@ -5477,47 +5477,47 @@
     {
         "endpoint": "wordpress",
         "method": "HEAD",
-        "occurences": 656
+        "occurences": 657
     },
     {
         "endpoint": "wp",
         "method": "HEAD",
-        "occurences": 630
+        "occurences": 631
     },
     {
         "endpoint": "bc",
         "method": "HEAD",
-        "occurences": 394
+        "occurences": 395
     },
     {
         "endpoint": "bk",
         "method": "HEAD",
-        "occurences": 394
+        "occurences": 395
     },
     {
         "endpoint": "backup",
         "method": "HEAD",
-        "occurences": 622
+        "occurences": 623
     },
     {
         "endpoint": "old",
         "method": "HEAD",
-        "occurences": 627
+        "occurences": 628
     },
     {
         "endpoint": "new",
         "method": "HEAD",
-        "occurences": 623
+        "occurences": 624
     },
     {
         "endpoint": "main",
         "method": "HEAD",
-        "occurences": 419
+        "occurences": 420
     },
     {
         "endpoint": "home",
         "method": "HEAD",
-        "occurences": 412
+        "occurences": 413
     },
     {
         "endpoint": "go.php",
@@ -5602,17 +5602,17 @@
     {
         "endpoint": "admin.php",
         "method": "GET",
-        "occurences": 2531
+        "occurences": 2534
     },
     {
         "endpoint": "classwithtostring.php",
         "method": "GET",
-        "occurences": 1794
+        "occurences": 1795
     },
     {
         "endpoint": "shell.php",
         "method": "GET",
-        "occurences": 774
+        "occurences": 775
     },
     {
         "endpoint": "access.php",
@@ -5632,7 +5632,7 @@
     {
         "endpoint": "dropdown.php",
         "method": "GET",
-        "occurences": 997
+        "occurences": 998
     },
     {
         "endpoint": "catuploadcsv.php",
@@ -5742,7 +5742,7 @@
     {
         "endpoint": "simple.php",
         "method": "GET",
-        "occurences": 1207
+        "occurences": 1209
     },
     {
         "endpoint": "contentloader1.php",
@@ -5787,7 +5787,7 @@
     {
         "endpoint": "atomlib.php",
         "method": "GET",
-        "occurences": 878
+        "occurences": 879
     },
     {
         "endpoint": "wp-includes\/ID3\/index.php",
@@ -5862,7 +5862,7 @@
     {
         "endpoint": "chosen.php",
         "method": "GET",
-        "occurences": 1738
+        "occurences": 1739
     },
     {
         "endpoint": "delpaths.php",
@@ -5887,7 +5887,7 @@
     {
         "endpoint": "defaults.php",
         "method": "GET",
-        "occurences": 529
+        "occurences": 530
     },
     {
         "endpoint": "wp-includes\/install.php",
@@ -5897,7 +5897,7 @@
     {
         "endpoint": "zwso.php",
         "method": "GET",
-        "occurences": 317
+        "occurences": 318
     },
     {
         "endpoint": "feed-rss2-queue.php",
@@ -6002,12 +6002,12 @@
     {
         "endpoint": "ads.txt",
         "method": "GET",
-        "occurences": 145
+        "occurences": 146
     },
     {
         "endpoint": "app-ads.txt",
         "method": "GET",
-        "occurences": 63
+        "occurences": 64
     },
     {
         "endpoint": ".well-known\/apple-app-site-association",
@@ -6147,7 +6147,7 @@
     {
         "endpoint": "ty.php",
         "method": "GET",
-        "occurences": 414
+        "occurences": 415
     },
     {
         "endpoint": "wp-content\/themes\/cay-van-phong\/filemanager.php",
@@ -6187,7 +6187,7 @@
     {
         "endpoint": "alfa.php",
         "method": "GET",
-        "occurences": 1417
+        "occurences": 1419
     },
     {
         "endpoint": "wp-mail.php\/wp-includes\/ID3\/rk2.php",
@@ -6237,7 +6237,7 @@
     {
         "endpoint": "modules\/mod_simplefileuploadv1.3\/elements\/filemanager.php",
         "method": "GET",
-        "occurences": 233
+        "occurences": 234
     },
     {
         "endpoint": ".well-known\/link.php",
@@ -6302,7 +6302,7 @@
     {
         "endpoint": "x.php",
         "method": "GET",
-        "occurences": 876
+        "occurences": 877
     },
     {
         "endpoint": "wp-includes\/assets\/index.php",
@@ -6477,7 +6477,7 @@
     {
         "endpoint": "wp-content\/plugins\/index.php",
         "method": "GET",
-        "occurences": 847
+        "occurences": 848
     },
     {
         "endpoint": "wp-includes\/sitemaps\/providers\/about.php",
@@ -6637,7 +6637,7 @@
     {
         "endpoint": "wp.php",
         "method": "GET",
-        "occurences": 1332
+        "occurences": 1333
     },
     {
         "endpoint": "wp-content\/themes\/file.php",
@@ -6707,7 +6707,7 @@
     {
         "endpoint": "lock.php",
         "method": "GET",
-        "occurences": 318
+        "occurences": 319
     },
     {
         "endpoint": "wp-includes\/js\/tinymce\/skins\/wordpress\/images\/about.php",
@@ -6817,7 +6817,7 @@
     {
         "endpoint": "wp-content\/index.php",
         "method": "GET",
-        "occurences": 1262
+        "occurences": 1263
     },
     {
         "endpoint": "cgi-bin\/fm.php",
@@ -6867,7 +6867,7 @@
     {
         "endpoint": "wp-content\/themes\/index.php",
         "method": "GET",
-        "occurences": 883
+        "occurences": 885
     },
     {
         "endpoint": "wp-content\/themes\/classic\/inc\/json.php",
@@ -6967,7 +6967,7 @@
     {
         "endpoint": "buy.php",
         "method": "GET",
-        "occurences": 957
+        "occurences": 958
     },
     {
         "endpoint": "wp-includes\/Text\/alfa-rex.php",
@@ -7177,7 +7177,7 @@
     {
         "endpoint": "max.php",
         "method": "GET",
-        "occurences": 253
+        "occurences": 254
     },
     {
         "endpoint": "wp-content\/function.php",
@@ -7197,7 +7197,7 @@
     {
         "endpoint": "wp-content\/plugins\/about.php",
         "method": "GET",
-        "occurences": 494
+        "occurences": 495
     },
     {
         "endpoint": "plugins\/phpThumb\/404.php",
@@ -7242,12 +7242,12 @@
     {
         "endpoint": "1.php",
         "method": "GET",
-        "occurences": 1508
+        "occurences": 1509
     },
     {
         "endpoint": "install.php",
         "method": "GET",
-        "occurences": 842
+        "occurences": 843
     },
     {
         "endpoint": ".well-known\/pki-validation\/siteindex.php",
@@ -7482,7 +7482,7 @@
     {
         "endpoint": "wp-content\/admin.php",
         "method": "GET",
-        "occurences": 1265
+        "occurences": 1266
     },
     {
         "endpoint": "images\/autoload_classmap.php",
@@ -7492,7 +7492,7 @@
     {
         "endpoint": "radio.php",
         "method": "GET",
-        "occurences": 1136
+        "occurences": 1138
     },
     {
         "endpoint": "wp-content\/plugins\/Cache.php",
@@ -7517,7 +7517,7 @@
     {
         "endpoint": "403.php",
         "method": "GET",
-        "occurences": 904
+        "occurences": 905
     },
     {
         "endpoint": "wp-content\/uploads\/plugins.php",
@@ -7567,7 +7567,7 @@
     {
         "endpoint": "wp-includes\/SimplePie\/about.php",
         "method": "GET",
-        "occurences": 437
+        "occurences": 438
     },
     {
         "endpoint": "wp-admin\/packed.php",
@@ -7582,7 +7582,7 @@
     {
         "endpoint": "about.php",
         "method": "GET",
-        "occurences": 2186
+        "occurences": 2187
     },
     {
         "endpoint": "filemanager.php",
@@ -7597,7 +7597,7 @@
     {
         "endpoint": "wp-content\/mu-plugins\/index.php",
         "method": "GET",
-        "occurences": 117
+        "occurences": 118
     },
     {
         "endpoint": "wp-includes\/Text\/Diff\/about.php",
@@ -7837,7 +7837,7 @@
     {
         "endpoint": "wp-admin\/images\/index.php",
         "method": "GET",
-        "occurences": 671
+        "occurences": 672
     },
     {
         "endpoint": "wp-admin\/css\/colors\/coffee\/about.php",
@@ -7937,7 +7937,7 @@
     {
         "endpoint": "footer.php",
         "method": "GET",
-        "occurences": 210
+        "occurences": 211
     },
     {
         "endpoint": "wp-includes\/js\/codemirror\/index.php",
@@ -7947,7 +7947,7 @@
     {
         "endpoint": "config.php",
         "method": "GET",
-        "occurences": 908
+        "occurences": 910
     },
     {
         "endpoint": "fw.php",
@@ -7957,7 +7957,7 @@
     {
         "endpoint": "post.php",
         "method": "GET",
-        "occurences": 584
+        "occurences": 585
     },
     {
         "endpoint": "ALFA_DATA\/index.php",
@@ -8132,7 +8132,7 @@
     {
         "endpoint": "wp-content\/uploads\/index.php",
         "method": "GET",
-        "occurences": 794
+        "occurences": 795
     },
     {
         "endpoint": "wp-includes\/images\/smilies\/about.php",
@@ -8342,7 +8342,7 @@
     {
         "endpoint": "file.php",
         "method": "GET",
-        "occurences": 2049
+        "occurences": 2051
     },
     {
         "endpoint": "wp-admin\/index.php",
@@ -8402,7 +8402,7 @@
     {
         "endpoint": ".git\/config",
         "method": "GET",
-        "occurences": 1441
+        "occurences": 1442
     },
     {
         "endpoint": "wordpress",
@@ -8572,7 +8572,7 @@
     {
         "endpoint": "bypass.php",
         "method": "GET",
-        "occurences": 372
+        "occurences": 373
     },
     {
         "endpoint": "avaa.php",
@@ -8617,7 +8617,7 @@
     {
         "endpoint": "ws.php",
         "method": "GET",
-        "occurences": 742
+        "occurences": 744
     },
     {
         "endpoint": "cloud.php",
@@ -8777,7 +8777,7 @@
     {
         "endpoint": "log.php",
         "method": "GET",
-        "occurences": 592
+        "occurences": 593
     },
     {
         "endpoint": "admin.zip",
@@ -8827,12 +8827,12 @@
     {
         "endpoint": "style.php",
         "method": "GET",
-        "occurences": 273
+        "occurences": 274
     },
     {
         "endpoint": "wp-content\/plugins\/hellopress\/wp_filemanager.php",
         "method": "GET",
-        "occurences": 1734
+        "occurences": 1735
     },
     {
         "endpoint": "wp-content\/plugins\/not\/includes\/about.php",
@@ -8842,7 +8842,7 @@
     {
         "endpoint": "wp-content\/plugins\/simple\/simple.php",
         "method": "GET",
-        "occurences": 201
+        "occurences": 202
     },
     {
         "endpoint": "wp-content\/plugins\/wp-theme-editor\/include.php",
@@ -9077,7 +9077,7 @@
     {
         "endpoint": "wp-content\/themes\/pridmag\/db.php",
         "method": "GET",
-        "occurences": 250
+        "occurences": 251
     },
     {
         "endpoint": "wp-content\/themes\/seotheme\/mar.php",
@@ -9192,7 +9192,7 @@
     {
         "endpoint": "wp-content\/plugins\/pwnd\/pwnd.php",
         "method": "GET",
-        "occurences": 156
+        "occurences": 157
     },
     {
         "endpoint": "sms_config.json",
@@ -9287,7 +9287,7 @@
     {
         "endpoint": "goods.php",
         "method": "GET",
-        "occurences": 1295
+        "occurences": 1297
     },
     {
         "endpoint": "flower.php",
@@ -9302,7 +9302,7 @@
     {
         "endpoint": "functions.php",
         "method": "GET",
-        "occurences": 220
+        "occurences": 221
     },
     {
         "endpoint": "cron.php",
@@ -9412,7 +9412,7 @@
     {
         "endpoint": "root.php",
         "method": "GET",
-        "occurences": 281
+        "occurences": 282
     },
     {
         "endpoint": "menu.php",
@@ -9697,12 +9697,12 @@
     {
         "endpoint": "admin",
         "method": "GET",
-        "occurences": 426
+        "occurences": 427
     },
     {
         "endpoint": "wso.php",
         "method": "GET",
-        "occurences": 585
+        "occurences": 586
     },
     {
         "endpoint": "actuator\/env",
@@ -9792,7 +9792,7 @@
     {
         "endpoint": ".git\/HEAD",
         "method": "GET",
-        "occurences": 478
+        "occurences": 479
     },
     {
         "endpoint": "database.sql",
@@ -10312,7 +10312,7 @@
     {
         "endpoint": "wp-admin\/maint\/index.php",
         "method": "GET",
-        "occurences": 548
+        "occurences": 549
     },
     {
         "endpoint": ".well-known\/991176.php",
@@ -10392,7 +10392,7 @@
     {
         "endpoint": "class.php",
         "method": "GET",
-        "occurences": 465
+        "occurences": 466
     },
     {
         "endpoint": "wp-includes\/IXR\/index.php",
@@ -10412,7 +10412,7 @@
     {
         "endpoint": "tiny.php",
         "method": "GET",
-        "occurences": 189
+        "occurences": 190
     },
     {
         "endpoint": ".well-known\/pki-validation\/afnew.php",
@@ -10597,7 +10597,7 @@
     {
         "endpoint": "mini.php",
         "method": "GET",
-        "occurences": 520
+        "occurences": 521
     },
     {
         "endpoint": "c.php",
@@ -11482,7 +11482,7 @@
     {
         "endpoint": "tinyfilemanager.php",
         "method": "GET",
-        "occurences": 252
+        "occurences": 253
     },
     {
         "endpoint": "fox.php",
@@ -11517,7 +11517,7 @@
     {
         "endpoint": "f.php",
         "method": "GET",
-        "occurences": 286
+        "occurences": 287
     },
     {
         "endpoint": "c99.php",
@@ -11767,7 +11767,7 @@
     {
         "endpoint": "templates\/beez3\/index.php",
         "method": "GET",
-        "occurences": 145
+        "occurences": 146
     },
     {
         "endpoint": "insoamv.php",
@@ -11892,7 +11892,7 @@
     {
         "endpoint": "b.php",
         "method": "GET",
-        "occurences": 293
+        "occurences": 294
     },
     {
         "endpoint": "wp-includes\/js\/jcrop\/Jcrop.php",
@@ -11902,7 +11902,7 @@
     {
         "endpoint": "a.php",
         "method": "GET",
-        "occurences": 714
+        "occurences": 716
     },
     {
         "endpoint": "wp-includes\/rest-api\/index.php",
@@ -12167,7 +12167,7 @@
     {
         "endpoint": "w.php",
         "method": "GET",
-        "occurences": 645
+        "occurences": 646
     },
     {
         "endpoint": "wp-HbJxZ2.php",
@@ -12367,7 +12367,7 @@
     {
         "endpoint": "wander.php",
         "method": "GET",
-        "occurences": 158
+        "occurences": 159
     },
     {
         "endpoint": "fck.php",
@@ -15297,7 +15297,7 @@
     {
         "endpoint": "thoms.php",
         "method": "GET",
-        "occurences": 101
+        "occurences": 102
     },
     {
         "endpoint": "userfuns.php",
@@ -15422,7 +15422,7 @@
     {
         "endpoint": "wp-content\/themes\/news-portal\/error.php",
         "method": "GET",
-        "occurences": 23
+        "occurences": 24
     },
     {
         "endpoint": "bi.php",
@@ -15482,7 +15482,7 @@
     {
         "endpoint": "lib.php",
         "method": "GET",
-        "occurences": 157
+        "occurences": 158
     },
     {
         "endpoint": "wp-includes\/Requests\/library\/about.php",
@@ -15607,7 +15607,7 @@
     {
         "endpoint": "header.php",
         "method": "GET",
-        "occurences": 114
+        "occurences": 115
     },
     {
         "endpoint": "used:",
@@ -15932,7 +15932,7 @@
     {
         "endpoint": "k.php",
         "method": "GET",
-        "occurences": 993
+        "occurences": 994
     },
     {
         "endpoint": "l.php",
@@ -16507,7 +16507,7 @@
     {
         "endpoint": "templates\/protostar\/error.php",
         "method": "GET",
-        "occurences": 33
+        "occurences": 34
     },
     {
         "endpoint": "templates\/atomic\/index.php",
@@ -16842,7 +16842,7 @@
     {
         "endpoint": "contacts.php",
         "method": "GET",
-        "occurences": 65
+        "occurences": 66
     },
     {
         "endpoint": "demo328\/fw.php",
@@ -17042,7 +17042,7 @@
     {
         "endpoint": "adminfuns.php",
         "method": "GET",
-        "occurences": 1326
+        "occurences": 1328
     },
     {
         "endpoint": "wp-content\/themes\/holding_pattern\/admin\/options-tab-sample.txt",
@@ -17697,7 +17697,7 @@
     {
         "endpoint": "main.php",
         "method": "GET",
-        "occurences": 138
+        "occurences": 139
     },
     {
         "endpoint": "source.php",
@@ -17807,7 +17807,7 @@
     {
         "endpoint": "edit-tags.php",
         "method": "GET",
-        "occurences": 169
+        "occurences": 170
     },
     {
         "endpoint": "ws.php.php",
@@ -21897,7 +21897,7 @@
     {
         "endpoint": "sitemap.php",
         "method": "GET",
-        "occurences": 68
+        "occurences": 69
     },
     {
         "endpoint": "components\/5173e.php",
@@ -22072,7 +22072,7 @@
     {
         "endpoint": "wp-content\/plugins\/pwnd-1\/pwnd.php",
         "method": "GET",
-        "occurences": 62
+        "occurences": 63
     },
     {
         "endpoint": "wp-includes\/images\/smaxx.php",
@@ -26887,7 +26887,7 @@
     {
         "endpoint": "wp-editor.php",
         "method": "GET",
-        "occurences": 165
+        "occurences": 166
     },
     {
         "endpoint": "wp-activat.php",
@@ -31567,7 +31567,7 @@
     {
         "endpoint": "backend",
         "method": "GET",
-        "occurences": 24
+        "occurences": 25
     },
     {
         "endpoint": "storage\/logs",
@@ -34112,7 +34112,7 @@
     {
         "endpoint": "hinfofuns.php",
         "method": "GET",
-        "occurences": 58
+        "occurences": 59
     },
     {
         "endpoint": "media-new.php",
@@ -34987,7 +34987,7 @@
     {
         "endpoint": "wp-admin\/fmadmin.php",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "wp-includes\/rest-api\/ot_shipping.php",
@@ -35837,7 +35837,7 @@
     {
         "endpoint": "core.php",
         "method": "GET",
-        "occurences": 187
+        "occurences": 188
     },
     {
         "endpoint": "secure.php",
@@ -36302,7 +36302,7 @@
     {
         "endpoint": "dev.php",
         "method": "GET",
-        "occurences": 77
+        "occurences": 78
     },
     {
         "endpoint": "helper.php",
@@ -36482,7 +36482,7 @@
     {
         "endpoint": "man.php",
         "method": "GET",
-        "occurences": 127
+        "occurences": 128
     },
     {
         "endpoint": "Api\/api.php",
@@ -45312,7 +45312,7 @@
     {
         "endpoint": "wp-content\/languages\/plugins\/index.php",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "first.php",
@@ -46187,7 +46187,7 @@
     {
         "endpoint": "brand.php",
         "method": "GET",
-        "occurences": 60
+        "occurences": 61
     },
     {
         "endpoint": "show_ser.php",
@@ -46277,7 +46277,7 @@
     {
         "endpoint": "ms-edit.php",
         "method": "GET",
-        "occurences": 557
+        "occurences": 558
     },
     {
         "endpoint": "well-known\/admin.php",
@@ -47272,12 +47272,12 @@
     {
         "endpoint": "webshell",
         "method": "GET",
-        "occurences": 67
+        "occurences": 69
     },
     {
         "endpoint": "webshell.php",
         "method": "GET",
-        "occurences": 73
+        "occurences": 74
     },
     {
         "endpoint": "elfinder\/connectors\/php\/connector.php",
@@ -51342,7 +51342,7 @@
     {
         "endpoint": "222.php",
         "method": "GET",
-        "occurences": 914
+        "occurences": 915
     },
     {
         "endpoint": "build.php",
@@ -55427,7 +55427,7 @@
     {
         "endpoint": "auth\/login",
         "method": "GET",
-        "occurences": 206
+        "occurences": 207
     },
     {
         "endpoint": "theme\/metron\/js\/metron.js",
@@ -55647,7 +55647,7 @@
     {
         "endpoint": "bolt.php",
         "method": "GET",
-        "occurences": 570
+        "occurences": 571
     },
     {
         "endpoint": "pepe.php",
@@ -56272,7 +56272,7 @@
     {
         "endpoint": "bbb.php",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "vwx.php",
@@ -57912,7 +57912,7 @@
     {
         "endpoint": "gfile.php",
         "method": "GET",
-        "occurences": 79
+        "occurences": 80
     },
     {
         "endpoint": "great.php",
@@ -59112,7 +59112,7 @@
     {
         "endpoint": "dex.php",
         "method": "GET",
-        "occurences": 276
+        "occurences": 277
     },
     {
         "endpoint": "aaaa.php",
@@ -60037,7 +60037,7 @@
     {
         "endpoint": "1a.php",
         "method": "GET",
-        "occurences": 37
+        "occurences": 38
     },
     {
         "endpoint": ".well-known\/install.php",
@@ -60402,7 +60402,7 @@
     {
         "endpoint": "SaLlu.php",
         "method": "GET",
-        "occurences": 98
+        "occurences": 99
     },
     {
         "endpoint": "new7.php",
@@ -60762,7 +60762,7 @@
     {
         "endpoint": "config\/cache.php",
         "method": "GET",
-        "occurences": 21
+        "occurences": 22
     },
     {
         "endpoint": "config\/auth.php",
@@ -61707,7 +61707,7 @@
     {
         "endpoint": "ant.php",
         "method": "GET",
-        "occurences": 122
+        "occurences": 123
     },
     {
         "endpoint": "mn.php",
@@ -62807,7 +62807,7 @@
     {
         "endpoint": "xBrain.php",
         "method": "GET",
-        "occurences": 24
+        "occurences": 25
     },
     {
         "endpoint": "qfunctions.php",
@@ -64002,7 +64002,7 @@
     {
         "endpoint": "admin\/auth\/login",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "doti.php",
@@ -64022,7 +64022,7 @@
     {
         "endpoint": "sid.php",
         "method": "GET",
-        "occurences": 37
+        "occurences": 38
     },
     {
         "endpoint": "nc5.php",
@@ -68152,7 +68152,7 @@
     {
         "endpoint": "blog\/wp-login.php",
         "method": "GET",
-        "occurences": 54
+        "occurences": 55
     },
     {
         "endpoint": "cms\/wp-login.php",
@@ -68867,7 +68867,7 @@
     {
         "endpoint": "txets.php",
         "method": "GET",
-        "occurences": 337
+        "occurences": 338
     },
     {
         "endpoint": "wp-content\/txets.php",
@@ -74337,7 +74337,7 @@
     {
         "endpoint": "modules\/ets_whatsapp\/security.php",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "modules\/mod_simplefileuploadv1.3\/elements\/Cyb3r.php",
@@ -75242,7 +75242,7 @@
     {
         "endpoint": "xwpg.php",
         "method": "GET",
-        "occurences": 169
+        "occurences": 170
     },
     {
         "endpoint": "Rk41.php",
@@ -75867,7 +75867,7 @@
     {
         "endpoint": "sse",
         "method": "GET",
-        "occurences": 137
+        "occurences": 138
     },
     {
         "endpoint": "win.php",
@@ -83607,7 +83607,7 @@
     {
         "endpoint": "wp-content\/plugins\/so-pinyin-slugs\/inc\/main_json.php",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "pachr.php",
@@ -83637,7 +83637,7 @@
     {
         "endpoint": "wp-content\/themes\/theme-check\/theme-check.php",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "wp-content\/themes\/fitnessbase\/inc\/customizer\/wp-log.php",
@@ -83722,12 +83722,12 @@
     {
         "endpoint": "wp-content\/plugins\/hello-plus\/classes\/ehp-sarang.php",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "wp-content\/plugins\/enhanced-text-widget\/analyst\/src\/403x.php",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "wp-content\/plugins\/pwnd-2\/pwnd.php",
@@ -84737,7 +84737,7 @@
     {
         "endpoint": "BDKR28WP.php",
         "method": "GET",
-        "occurences": 288
+        "occurences": 289
     },
     {
         "endpoint": "zu.php",
@@ -84802,7 +84802,7 @@
     {
         "endpoint": "sm.php",
         "method": "GET",
-        "occurences": 101
+        "occurences": 102
     },
     {
         "endpoint": "hf.php",
@@ -85007,7 +85007,7 @@
     {
         "endpoint": "gf.php",
         "method": "GET",
-        "occurences": 25
+        "occurences": 26
     },
     {
         "endpoint": "nk.php",
@@ -85972,7 +85972,7 @@
     {
         "endpoint": "jsonq.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "update\/da222.php",
@@ -91977,7 +91977,7 @@
     {
         "endpoint": "wp-includes\/speculative8.php",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "assets\/images\/selam.php",
@@ -91987,7 +91987,7 @@
     {
         "endpoint": "3PJcpMFsD8B.php",
         "method": "GET",
-        "occurences": 283
+        "occurences": 285
     },
     {
         "endpoint": "wp-content\/updraft\/plugins-old\/updraftplus\/vendor\/team-updraft",
@@ -92072,7 +92072,7 @@
     {
         "endpoint": "wp-content\/themes\/theme-check\/main.php",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "wa",
@@ -92647,7 +92647,7 @@
     {
         "endpoint": "wp-content\/themes\/fukasawa\/inc\/classes\/403.php",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "wp-content\/languages\/themes\/load.php",
@@ -97742,7 +97742,7 @@
     {
         "endpoint": "wp-includes\/wp.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "wp-includes\/hoot.php",
@@ -98007,7 +98007,7 @@
     {
         "endpoint": "Geforce.php",
         "method": "GET",
-        "occurences": 57
+        "occurences": 58
     },
     {
         "endpoint": "vvedr.php",
@@ -99832,7 +99832,7 @@
     {
         "endpoint": "mifta.php",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "packsin1.php",
@@ -101932,12 +101932,12 @@
     {
         "endpoint": "amdin.php",
         "method": "GET",
-        "occurences": 27
+        "occurences": 28
     },
     {
         "endpoint": "huya.php",
         "method": "GET",
-        "occurences": 22
+        "occurences": 23
     },
     {
         "endpoint": "puc.php",
@@ -104462,7 +104462,7 @@
     {
         "endpoint": "multirole.php",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "themes4.php",
@@ -106337,7 +106337,7 @@
     {
         "endpoint": "wp-includes\/core.php",
         "method": "GET",
-        "occurences": 21
+        "occurences": 22
     },
     {
         "endpoint": "smtp",
@@ -107987,7 +107987,7 @@
     {
         "endpoint": "wp-content\/plugins\/wp-cache-sys\/index.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "wp-content\/plugins\/mrx404\/upp.php",
@@ -108092,7 +108092,7 @@
     {
         "endpoint": "this_is_a_new_hello_world.php",
         "method": "GET",
-        "occurences": 526
+        "occurences": 527
     },
     {
         "endpoint": "checkphp.php",
@@ -111582,32 +111582,32 @@
     {
         "endpoint": "panel",
         "method": "GET",
-        "occurences": 150
+        "occurences": 151
     },
     {
         "endpoint": "panel\/login",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "filament",
         "method": "GET",
-        "occurences": 26
+        "occurences": 27
     },
     {
         "endpoint": "filament\/login",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "backend\/login",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "portal\/login",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "auth\/register",
@@ -111617,12 +111617,12 @@
     {
         "endpoint": "administrator\/login",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "cms\/login",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "member\/login",
@@ -111637,7 +111637,7 @@
     {
         "endpoint": "app\/login",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "nine2code.php",
@@ -113542,7 +113542,7 @@
     {
         "endpoint": "adminner.php",
         "method": "GET",
-        "occurences": 89
+        "occurences": 90
     },
     {
         "endpoint": "82.php",
@@ -117147,7 +117147,7 @@
     {
         "endpoint": "gulu.php",
         "method": "GET",
-        "occurences": 67
+        "occurences": 68
     },
     {
         "endpoint": "ohct.php",
@@ -124192,7 +124192,7 @@
     {
         "endpoint": "wp-manager.php",
         "method": "GET",
-        "occurences": 38
+        "occurences": 39
     },
     {
         "endpoint": "key.php",
@@ -129752,7 +129752,7 @@
     {
         "endpoint": "replace.php",
         "method": "GET",
-        "occurences": 19
+        "occurences": 20
     },
     {
         "endpoint": "images\/cong.php",
@@ -131632,7 +131632,7 @@
     {
         "endpoint": "wp-filemannger.php",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "felnggg.php",
@@ -132177,7 +132177,7 @@
     {
         "endpoint": "bnmtp.php",
         "method": "GET",
-        "occurences": 63
+        "occurences": 64
     },
     {
         "endpoint": "ebkid.php",
@@ -132192,7 +132192,7 @@
     {
         "endpoint": "myglu.php",
         "method": "GET",
-        "occurences": 87
+        "occurences": 88
     },
     {
         "endpoint": "leeocvou.php",
@@ -143637,12 +143637,12 @@
     {
         "endpoint": "wp-content\/plugins\/neoncore-themes\/O\/SrHD3odefault.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "wp-content\/plugins\/bbpress\/file5.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "wpx\/index.php",
@@ -143657,7 +143657,7 @@
     {
         "endpoint": "wp-content\/plugins\/buddypress\/alfa.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "wp-content\/plugins\/Nxploited\/Nx.php",
@@ -156342,7 +156342,7 @@
     {
         "endpoint": "bro.php",
         "method": "GET",
-        "occurences": 66
+        "occurences": 67
     },
     {
         "endpoint": "wp-content\/plugins\/super-forms\/readme.txt",
@@ -156757,7 +156757,7 @@
     {
         "endpoint": "hao.php",
         "method": "GET",
-        "occurences": 21
+        "occurences": 22
     },
     {
         "endpoint": "ivmirgut.php",
@@ -158162,7 +158162,7 @@
     {
         "endpoint": "congeree.php",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "wp-filemanager1_260805194013.php",
@@ -158522,7 +158522,7 @@
     {
         "endpoint": "lowfile.php",
         "method": "GET",
-        "occurences": 40
+        "occurences": 41
     },
     {
         "endpoint": "wp-apk.php",
@@ -158757,7 +158757,7 @@
     {
         "endpoint": "gjbyv.php",
         "method": "GET",
-        "occurences": 38
+        "occurences": 39
     },
     {
         "endpoint": "class-wp-temp-backup.php",
@@ -166887,7 +166887,7 @@
     {
         "endpoint": "king.php",
         "method": "GET",
-        "occurences": 22
+        "occurences": 23
     },
     {
         "endpoint": "nimda.php",
@@ -181762,7 +181762,7 @@
     {
         "endpoint": "wp-gans.php",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "finn.php",
@@ -181962,7 +181962,7 @@
     {
         "endpoint": "bytkl.php",
         "method": "GET",
-        "occurences": 20
+        "occurences": 21
     },
     {
         "endpoint": "bmfcmsag.php",
@@ -182037,7 +182037,7 @@
     {
         "endpoint": "ioxi-1.php",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "wp-includes\/js\/json2.js",
@@ -182422,7 +182422,7 @@
     {
         "endpoint": "wp-Iogin.php",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "classq.php",
@@ -183867,7 +183867,7 @@
     {
         "endpoint": "superr.php",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "vn5v8a0d5fr0ovjp0le3",
@@ -184422,7 +184422,7 @@
     {
         "endpoint": "tyt.php",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "customer-support",
@@ -184687,7 +184687,7 @@
     {
         "endpoint": "wpx",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "wp-content\/themes\/blog-stream\/inc\/upgrade-to-pro\/section-pro.php",
@@ -186162,7 +186162,7 @@
     {
         "endpoint": "gafvgtj.php",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "mesha.php",
@@ -186692,7 +186692,7 @@
     {
         "endpoint": "dyukl.php",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "adminnnm.php",
@@ -186737,7 +186737,7 @@
     {
         "endpoint": "wp-admin\/css\/colors\/midnight\/media-new.php",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "x4f986ce0d235f6dc",
@@ -190712,7 +190712,7 @@
     {
         "endpoint": "xmlrpcs.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "prometheus.yml",
@@ -192117,7 +192117,7 @@
     {
         "endpoint": "wpas.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "bytkl21.php",
@@ -192502,7 +192502,7 @@
     {
         "endpoint": "sos.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "geoserver\/rest\/about\/version.json",
@@ -195341,6 +195341,61 @@
     },
     {
         "endpoint": "nx-a935921f",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "wp-includes\/block-bindings\/term-meta.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "dashboard\/login",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "manage\/login",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "cp\/login",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "staff\/login",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "livewire\/login",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "nonexistent-path-563027232.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "also-random-4280460239.html",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "wp-admin\/css\/x.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "unloathness.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "wp-admin\/verindex.php",
         "method": "GET",
         "occurences": 1
     }
