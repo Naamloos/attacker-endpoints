@@ -12,7 +12,7 @@
     {
         "endpoint": ".well-known\/discord",
         "method": "GET",
-        "occurences": 603
+        "occurences": 604
     },
     {
         "endpoint": "\/wordpress",
@@ -5467,7 +5467,7 @@
     {
         "endpoint": ".env",
         "method": "GET",
-        "occurences": 2629
+        "occurences": 2635
     },
     {
         "endpoint": "wp-content",
@@ -5857,7 +5857,7 @@
     {
         "endpoint": "phpinfo.php",
         "method": "GET",
-        "occurences": 582
+        "occurences": 586
     },
     {
         "endpoint": "chosen.php",
@@ -6102,7 +6102,7 @@
     {
         "endpoint": "_profiler\/phpinfo",
         "method": "GET",
-        "occurences": 370
+        "occurences": 373
     },
     {
         "endpoint": "wp-admin\/setup-config.php",
@@ -6252,7 +6252,7 @@
     {
         "endpoint": "info.php",
         "method": "GET",
-        "occurences": 1757
+        "occurences": 1760
     },
     {
         "endpoint": "wp-includes\/assets\/about.php",
@@ -6262,7 +6262,7 @@
     {
         "endpoint": "test.php",
         "method": "GET",
-        "occurences": 824
+        "occurences": 827
     },
     {
         "endpoint": "wp-admin\/css\/colors\/ectoplasm\/wp-login.php",
@@ -6532,7 +6532,7 @@
     {
         "endpoint": "wp-configs.php",
         "method": "GET",
-        "occurences": 598
+        "occurences": 599
     },
     {
         "endpoint": "wp-includes\/Text\/wp.php",
@@ -7947,7 +7947,7 @@
     {
         "endpoint": "config.php",
         "method": "GET",
-        "occurences": 915
+        "occurences": 916
     },
     {
         "endpoint": "fw.php",
@@ -8402,7 +8402,7 @@
     {
         "endpoint": ".git\/config",
         "method": "GET",
-        "occurences": 1450
+        "occurences": 1456
     },
     {
         "endpoint": "wordpress",
@@ -8457,7 +8457,7 @@
     {
         "endpoint": "backup",
         "method": "GET",
-        "occurences": 46
+        "occurences": 47
     },
     {
         "endpoint": "demo",
@@ -8787,7 +8787,7 @@
     {
         "endpoint": "backup.zip",
         "method": "GET",
-        "occurences": 81
+        "occurences": 82
     },
     {
         "endpoint": "administrator.zip",
@@ -8797,12 +8797,12 @@
     {
         "endpoint": "database.zip",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "dump.sql",
         "method": "GET",
-        "occurences": 108
+        "occurences": 109
     },
     {
         "endpoint": "assets\/admin\/plugins\/elfinder\/connectors\/php\/connector.php",
@@ -8812,7 +8812,7 @@
     {
         "endpoint": "config\/secrets.yml",
         "method": "GET",
-        "occurences": 94
+        "occurences": 95
     },
     {
         "endpoint": "wp-content\/plugins\/wp-file-manager-pro\/lib\/php\/connector.minimal.php",
@@ -9182,12 +9182,12 @@
     {
         "endpoint": "filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 162
+        "occurences": 163
     },
     {
         "endpoint": "assets\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": "wp-content\/plugins\/pwnd\/pwnd.php",
@@ -9202,17 +9202,17 @@
     {
         "endpoint": ".aws\/config",
         "method": "GET",
-        "occurences": 325
+        "occurences": 326
     },
     {
         "endpoint": "secrets.json",
         "method": "GET",
-        "occurences": 270
+        "occurences": 271
     },
     {
         "endpoint": ".git-credentials",
         "method": "GET",
-        "occurences": 204
+        "occurences": 205
     },
     {
         "endpoint": "email.config",
@@ -9222,12 +9222,12 @@
     {
         "endpoint": "terraform.tfstate",
         "method": "GET",
-        "occurences": 153
+        "occurences": 154
     },
     {
         "endpoint": "credentials.json",
         "method": "GET",
-        "occurences": 267
+        "occurences": 268
     },
     {
         "endpoint": "smtp.json",
@@ -9237,7 +9237,7 @@
     {
         "endpoint": ".ssh\/id_rsa",
         "method": "GET",
-        "occurences": 141
+        "occurences": 142
     },
     {
         "endpoint": ".bitbucket-pipelines.yml",
@@ -9247,7 +9247,7 @@
     {
         "endpoint": ".env.production",
         "method": "GET",
-        "occurences": 748
+        "occurences": 752
     },
     {
         "endpoint": "s3cmd.ini",
@@ -9257,7 +9257,7 @@
     {
         "endpoint": "Dockerrun.aws.json",
         "method": "GET",
-        "occurences": 37
+        "occurences": 38
     },
     {
         "endpoint": "wp-content\/plugins\/WordPressCore\/include.php",
@@ -9267,7 +9267,7 @@
     {
         "endpoint": ".aws\/credentials",
         "method": "GET",
-        "occurences": 565
+        "occurences": 567
     },
     {
         "endpoint": "adminer-3.3.1-mysql-en.php",
@@ -9607,7 +9607,7 @@
     {
         "endpoint": "core",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "adminer-3.3.1-en.php",
@@ -9667,7 +9667,7 @@
     {
         "endpoint": "assets\/plugins\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "license.txt",
@@ -9682,7 +9682,7 @@
     {
         "endpoint": "admin\/.env",
         "method": "GET",
-        "occurences": 482
+        "occurences": 485
     },
     {
         "endpoint": "wp-content\/plugins\/superlogoshowcase-wp\/sls-wp-admin\/pages\/exportAjax.php",
@@ -9707,7 +9707,7 @@
     {
         "endpoint": "actuator\/env",
         "method": "GET",
-        "occurences": 157
+        "occurences": 159
     },
     {
         "endpoint": "server",
@@ -9717,7 +9717,7 @@
     {
         "endpoint": ".vscode\/sftp.json",
         "method": "GET",
-        "occurences": 290
+        "occurences": 291
     },
     {
         "endpoint": "about",
@@ -9727,7 +9727,7 @@
     {
         "endpoint": "debug\/default\/view",
         "method": "GET",
-        "occurences": 112
+        "occurences": 113
     },
     {
         "endpoint": "v2\/_catalog",
@@ -9752,7 +9752,7 @@
     {
         "endpoint": ".DS_Store",
         "method": "GET",
-        "occurences": 71
+        "occurences": 72
     },
     {
         "endpoint": "s\/33e27393e2431313e2838313\/_\/;\/META-INF\/maven\/com.atlassian.jira\/jira-webapp-dist\/pom.properties",
@@ -9762,7 +9762,7 @@
     {
         "endpoint": "config.json",
         "method": "GET",
-        "occurences": 329
+        "occurences": 330
     },
     {
         "endpoint": "adminer-3.0.1-mysql.php",
@@ -9787,17 +9787,17 @@
     {
         "endpoint": ".kube\/config",
         "method": "GET",
-        "occurences": 71
+        "occurences": 72
     },
     {
         "endpoint": ".git\/HEAD",
         "method": "GET",
-        "occurences": 488
+        "occurences": 490
     },
     {
         "endpoint": "database.sql",
         "method": "GET",
-        "occurences": 117
+        "occurences": 118
     },
     {
         "endpoint": "_vti_pvt\/service.pwd",
@@ -9807,7 +9807,7 @@
     {
         "endpoint": "config.yaml",
         "method": "GET",
-        "occurences": 109
+        "occurences": 110
     },
     {
         "endpoint": "etc\/ssl\/private\/server.key",
@@ -9827,12 +9827,12 @@
     {
         "endpoint": "config.yml",
         "method": "GET",
-        "occurences": 133
+        "occurences": 134
     },
     {
         "endpoint": "backup.sql",
         "method": "GET",
-        "occurences": 109
+        "occurences": 110
     },
     {
         "endpoint": "feed",
@@ -9842,22 +9842,22 @@
     {
         "endpoint": "web.config",
         "method": "GET",
-        "occurences": 105
+        "occurences": 106
     },
     {
         "endpoint": "docker-compose.yml",
         "method": "GET",
-        "occurences": 264
+        "occurences": 265
     },
     {
         "endpoint": ".ssh\/id_ed25519",
         "method": "GET",
-        "occurences": 123
+        "occurences": 124
     },
     {
         "endpoint": "backup.tar.gz",
         "method": "GET",
-        "occurences": 75
+        "occurences": 76
     },
     {
         "endpoint": "_vti_pvt\/authors.pwd",
@@ -9867,7 +9867,7 @@
     {
         "endpoint": "server.key",
         "method": "GET",
-        "occurences": 151
+        "occurences": 152
     },
     {
         "endpoint": "user_secrets.yml",
@@ -9897,12 +9897,12 @@
     {
         "endpoint": "api\/.env",
         "method": "GET",
-        "occurences": 657
+        "occurences": 661
     },
     {
         "endpoint": ".svn\/wc.db",
         "method": "GET",
-        "occurences": 106
+        "occurences": 107
     },
     {
         "endpoint": "adminer-3.2.2-mysql-en.php",
@@ -9922,7 +9922,7 @@
     {
         "endpoint": ".env.bak",
         "method": "GET",
-        "occurences": 541
+        "occurences": 545
     },
     {
         "endpoint": "adminer-3.7.0-mysql.php",
@@ -9942,7 +9942,7 @@
     {
         "endpoint": "sftp-config.json",
         "method": "GET",
-        "occurences": 133
+        "occurences": 134
     },
     {
         "endpoint": ".env.base-distante",
@@ -9962,42 +9962,42 @@
     {
         "endpoint": "backup\/.env",
         "method": "GET",
-        "occurences": 169
+        "occurences": 171
     },
     {
         "endpoint": "old\/.env",
         "method": "GET",
-        "occurences": 194
+        "occurences": 197
     },
     {
         "endpoint": "laravel\/.env",
         "method": "GET",
-        "occurences": 362
+        "occurences": 365
     },
     {
         "endpoint": ".env.save",
         "method": "GET",
-        "occurences": 455
+        "occurences": 459
     },
     {
         "endpoint": "backend\/.env",
         "method": "GET",
-        "occurences": 575
+        "occurences": 579
     },
     {
         "endpoint": ".env.development",
         "method": "GET",
-        "occurences": 492
+        "occurences": 496
     },
     {
         "endpoint": "application\/.env",
         "method": "GET",
-        "occurences": 225
+        "occurences": 226
     },
     {
         "endpoint": "web\/.env",
         "method": "GET",
-        "occurences": 334
+        "occurences": 337
     },
     {
         "endpoint": "blog\/.env",
@@ -10007,37 +10007,37 @@
     {
         "endpoint": ".env~",
         "method": "GET",
-        "occurences": 190
+        "occurences": 193
     },
     {
         "endpoint": "cron\/.env",
         "method": "GET",
-        "occurences": 116
+        "occurences": 118
     },
     {
         "endpoint": "v2\/.env",
         "method": "GET",
-        "occurences": 190
+        "occurences": 193
     },
     {
         "endpoint": "staging\/.env",
         "method": "GET",
-        "occurences": 195
+        "occurences": 197
     },
     {
         "endpoint": "mail\/.env",
         "method": "GET",
-        "occurences": 125
+        "occurences": 127
     },
     {
         "endpoint": "app\/.env",
         "method": "GET",
-        "occurences": 512
+        "occurences": 516
     },
     {
         "endpoint": "public\/.env",
         "method": "GET",
-        "occurences": 360
+        "occurences": 363
     },
     {
         "endpoint": "plugins\/elfinder\/php\/connector.php",
@@ -10147,7 +10147,7 @@
     {
         "endpoint": "dev\/.env",
         "method": "GET",
-        "occurences": 277
+        "occurences": 280
     },
     {
         "endpoint": "admin\/view\/javascript\/common.js",
@@ -10182,7 +10182,7 @@
     {
         "endpoint": "wp-content\/uploads",
         "method": "GET",
-        "occurences": 118
+        "occurences": 119
     },
     {
         "endpoint": "wp-includes",
@@ -10192,7 +10192,7 @@
     {
         "endpoint": "wp-admin\/images",
         "method": "GET",
-        "occurences": 41
+        "occurences": 42
     },
     {
         "endpoint": "wp-admin\/maint",
@@ -10272,22 +10272,22 @@
     {
         "endpoint": ".gitlab-ci.yml",
         "method": "GET",
-        "occurences": 212
+        "occurences": 213
     },
     {
         "endpoint": ".svn\/entries",
         "method": "GET",
-        "occurences": 138
+        "occurences": 139
     },
     {
         "endpoint": "sitemap_index.xml",
         "method": "GET",
-        "occurences": 85
+        "occurences": 86
     },
     {
         "endpoint": "vendor\/laravel-filemanager\/js\/script.js",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "public\/vendor\/laravel-filemanager\/js\/script.js",
@@ -10557,7 +10557,7 @@
     {
         "endpoint": "wp-config-sample.php",
         "method": "GET",
-        "occurences": 330
+        "occurences": 331
     },
     {
         "endpoint": "uploads\/xleet.php",
@@ -11312,12 +11312,12 @@
     {
         "endpoint": "phpinfo",
         "method": "GET",
-        "occurences": 336
+        "occurences": 339
     },
     {
         "endpoint": ".env.prod",
         "method": "GET",
-        "occurences": 396
+        "occurences": 400
     },
     {
         "endpoint": "login\/.env",
@@ -11332,7 +11332,7 @@
     {
         "endpoint": "php_info.php",
         "method": "GET",
-        "occurences": 195
+        "occurences": 196
     },
     {
         "endpoint": "wp-ver.php",
@@ -11342,7 +11342,7 @@
     {
         "endpoint": "env",
         "method": "GET",
-        "occurences": 179
+        "occurences": 181
     },
     {
         "endpoint": "admin\/actuator\/env",
@@ -11367,7 +11367,7 @@
     {
         "endpoint": ".env.php",
         "method": "GET",
-        "occurences": 96
+        "occurences": 97
     },
     {
         "endpoint": "beta\/.env",
@@ -11377,12 +11377,12 @@
     {
         "endpoint": "prod\/.env",
         "method": "GET",
-        "occurences": 165
+        "occurences": 167
     },
     {
         "endpoint": "env.js",
         "method": "GET",
-        "occurences": 171
+        "occurences": 172
     },
     {
         "endpoint": ".json",
@@ -11392,12 +11392,12 @@
     {
         "endpoint": "config\/.env",
         "method": "GET",
-        "occurences": 413
+        "occurences": 417
     },
     {
         "endpoint": ".env.local",
         "method": "GET",
-        "occurences": 824
+        "occurences": 828
     },
     {
         "endpoint": "api\/shared\/config\/config.env",
@@ -11472,7 +11472,7 @@
     {
         "endpoint": "backup.php",
         "method": "GET",
-        "occurences": 232
+        "occurences": 233
     },
     {
         "endpoint": "wp-includes\/theme-compat\/wp-conflg.php",
@@ -13677,7 +13677,7 @@
     {
         "endpoint": "wp-admin\/js",
         "method": "GET",
-        "occurences": 64
+        "occurences": 65
     },
     {
         "endpoint": "wp-content\/upgrade",
@@ -13767,7 +13767,7 @@
     {
         "endpoint": "wp-includes\/widgets",
         "method": "GET",
-        "occurences": 31
+        "occurences": 32
     },
     {
         "endpoint": "wp-content\/uploads\/ao_ccss",
@@ -13812,12 +13812,12 @@
     {
         "endpoint": "appsettings.json",
         "method": "GET",
-        "occurences": 202
+        "occurences": 203
     },
     {
         "endpoint": "appsettings.Production.json",
         "method": "GET",
-        "occurences": 91
+        "occurences": 92
     },
     {
         "endpoint": "admin\/appsettings.json",
@@ -15077,7 +15077,7 @@
     {
         "endpoint": "images\/images\/cache.php",
         "method": "GET",
-        "occurences": 89
+        "occurences": 90
     },
     {
         "endpoint": "wp-admin\/images\/links.php",
@@ -15112,12 +15112,12 @@
     {
         "endpoint": "php-info.php",
         "method": "GET",
-        "occurences": 146
+        "occurences": 148
     },
     {
         "endpoint": "public\/phpinfo.php",
         "method": "GET",
-        "occurences": 87
+        "occurences": 89
     },
     {
         "endpoint": "server_info.php",
@@ -15127,12 +15127,12 @@
     {
         "endpoint": "config.js",
         "method": "GET",
-        "occurences": 279
+        "occurences": 280
     },
     {
         "endpoint": "symfony\/.env",
         "method": "GET",
-        "occurences": 72
+        "occurences": 74
     },
     {
         "endpoint": "django\/.env",
@@ -15147,12 +15147,12 @@
     {
         "endpoint": "next\/.env",
         "method": "GET",
-        "occurences": 63
+        "occurences": 65
     },
     {
         "endpoint": "nuxt\/.env",
         "method": "GET",
-        "occurences": 64
+        "occurences": 66
     },
     {
         "endpoint": "react\/.env",
@@ -15162,7 +15162,7 @@
     {
         "endpoint": "vue\/.env",
         "method": "GET",
-        "occurences": 54
+        "occurences": 55
     },
     {
         "endpoint": "wp-includes\/certificates\/plugins.php",
@@ -15452,7 +15452,7 @@
     {
         "endpoint": "core\/.env",
         "method": "GET",
-        "occurences": 361
+        "occurences": 364
     },
     {
         "endpoint": "wp-content\/plugins\/yyobang\/mar.php",
@@ -15522,7 +15522,7 @@
     {
         "endpoint": "wp-settings.php",
         "method": "GET",
-        "occurences": 64
+        "occurences": 65
     },
     {
         "endpoint": "wp-admin\/images\/atomlib.php",
@@ -15542,7 +15542,7 @@
     {
         "endpoint": "settings.php",
         "method": "GET",
-        "occurences": 236
+        "occurences": 237
     },
     {
         "endpoint": "used",
@@ -15907,12 +15907,12 @@
     {
         "endpoint": "i.php",
         "method": "GET",
-        "occurences": 483
+        "occurences": 486
     },
     {
         "endpoint": "p.php",
         "method": "GET",
-        "occurences": 386
+        "occurences": 388
     },
     {
         "endpoint": "q.php",
@@ -17012,7 +17012,7 @@
     {
         "endpoint": "setup-config.php",
         "method": "GET",
-        "occurences": 108
+        "occurences": 109
     },
     {
         "endpoint": "wp-admin\/includes\/themes.php",
@@ -17097,7 +17097,7 @@
     {
         "endpoint": "elmah.axd",
         "method": "GET",
-        "occurences": 36
+        "occurences": 37
     },
     {
         "endpoint": "filemanager\/php\/connector.minimal.php",
@@ -17447,12 +17447,12 @@
     {
         "endpoint": "php.php",
         "method": "GET",
-        "occurences": 572
+        "occurences": 574
     },
     {
         "endpoint": "pi.php",
         "method": "GET",
-        "occurences": 282
+        "occurences": 284
     },
     {
         "endpoint": "config.phpinfo",
@@ -17462,7 +17462,7 @@
     {
         "endpoint": "admin\/phpinfo.php",
         "method": "GET",
-        "occurences": 203
+        "occurences": 205
     },
     {
         "endpoint": "www.naamloos.sql",
@@ -18272,12 +18272,12 @@
     {
         "endpoint": "blog.env",
         "method": "GET",
-        "occurences": 19
+        "occurences": 20
     },
     {
         "endpoint": "wp-content\/.env",
         "method": "GET",
-        "occurences": 22
+        "occurences": 23
     },
     {
         "endpoint": "library\/.env",
@@ -18287,17 +18287,17 @@
     {
         "endpoint": "nextjs-app\/.env",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": "node-api\/.env",
         "method": "GET",
-        "occurences": 22
+        "occurences": 23
     },
     {
         "endpoint": "vendor\/.env",
         "method": "GET",
-        "occurences": 136
+        "occurences": 139
     },
     {
         "endpoint": "home\/user\/.aws\/credentials",
@@ -18312,17 +18312,17 @@
     {
         "endpoint": ".envs\/.production\/.django",
         "method": "GET",
-        "occurences": 16
+        "occurences": 17
     },
     {
         "endpoint": "react-app\/.env",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "react-app\/.env.production",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "config\/secrets.json",
@@ -18337,7 +18337,7 @@
     {
         "endpoint": "config.py",
         "method": "GET",
-        "occurences": 20
+        "occurences": 21
     },
     {
         "endpoint": "naamloos.sql.zip",
@@ -18487,7 +18487,7 @@
     {
         "endpoint": ".env.example",
         "method": "GET",
-        "occurences": 478
+        "occurences": 482
     },
     {
         "endpoint": "wp-includes\/Text\/wp-tn.php",
@@ -21597,7 +21597,7 @@
     {
         "endpoint": "debug.php",
         "method": "GET",
-        "occurences": 112
+        "occurences": 114
     },
     {
         "endpoint": "superadmin.php",
@@ -22402,12 +22402,12 @@
     {
         "endpoint": ".env.dev",
         "method": "GET",
-        "occurences": 350
+        "occurences": 354
     },
     {
         "endpoint": ".env.backup",
         "method": "GET",
-        "occurences": 495
+        "occurences": 499
     },
     {
         "endpoint": "config\/config.env",
@@ -22427,7 +22427,7 @@
     {
         "endpoint": "private\/.env",
         "method": "GET",
-        "occurences": 141
+        "occurences": 143
     },
     {
         "endpoint": "hidden\/.env",
@@ -22552,7 +22552,7 @@
     {
         "endpoint": ".git\/logs\/HEAD",
         "method": "GET",
-        "occurences": 102
+        "occurences": 103
     },
     {
         "endpoint": ".gitignore",
@@ -22562,7 +22562,7 @@
     {
         "endpoint": ".gitmodules",
         "method": "GET",
-        "occurences": 88
+        "occurences": 89
     },
     {
         "endpoint": ".git\/refs\/heads\/main",
@@ -22587,7 +22587,7 @@
     {
         "endpoint": ".git\/index",
         "method": "GET",
-        "occurences": 93
+        "occurences": 94
     },
     {
         "endpoint": ".git\/info\/exclude",
@@ -22632,12 +22632,12 @@
     {
         "endpoint": "wordpress\/.env",
         "method": "GET",
-        "occurences": 72
+        "occurences": 74
     },
     {
         "endpoint": "db.sql",
         "method": "GET",
-        "occurences": 82
+        "occurences": 83
     },
     {
         "endpoint": "dump.tar.gz",
@@ -22652,12 +22652,12 @@
     {
         "endpoint": "backups\/.env",
         "method": "GET",
-        "occurences": 73
+        "occurences": 75
     },
     {
         "endpoint": "db\/.env",
         "method": "GET",
-        "occurences": 45
+        "occurences": 46
     },
     {
         "endpoint": "debug.log",
@@ -22667,7 +22667,7 @@
     {
         "endpoint": "error.log",
         "method": "GET",
-        "occurences": 67
+        "occurences": 68
     },
     {
         "endpoint": "logs\/debug.log",
@@ -22677,7 +22677,7 @@
     {
         "endpoint": "logs\/error.log",
         "method": "GET",
-        "occurences": 35
+        "occurences": 36
     },
     {
         "endpoint": "tmp\/error.log",
@@ -22697,7 +22697,7 @@
     {
         "endpoint": "aws_credentials.txt",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "aws\/config.ini",
@@ -22752,7 +22752,7 @@
     {
         "endpoint": "id_rsa",
         "method": "GET",
-        "occurences": 102
+        "occurences": 103
     },
     {
         "endpoint": "id_rsa.pub",
@@ -22832,7 +22832,7 @@
     {
         "endpoint": "k8s\/.env",
         "method": "GET",
-        "occurences": 69
+        "occurences": 70
     },
     {
         "endpoint": "vault\/.env",
@@ -22852,12 +22852,12 @@
     {
         "endpoint": ".circleci\/config.yml",
         "method": "GET",
-        "occurences": 92
+        "occurences": 93
     },
     {
         "endpoint": ".travis.yml",
         "method": "GET",
-        "occurences": 105
+        "occurences": 106
     },
     {
         "endpoint": ".github\/workflows\/deploy.yml",
@@ -22872,7 +22872,7 @@
     {
         "endpoint": "azure-pipelines.yml",
         "method": "GET",
-        "occurences": 43
+        "occurences": 44
     },
     {
         "endpoint": "gitlab-ci.yml",
@@ -23427,7 +23427,7 @@
     {
         "endpoint": ".s3cfg",
         "method": "GET",
-        "occurences": 163
+        "occurences": 164
     },
     {
         "endpoint": ".s3cfg.bak",
@@ -23507,7 +23507,7 @@
     {
         "endpoint": "s3-credentials.json",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "s3-credentials.bak",
@@ -24052,7 +24052,7 @@
     {
         "endpoint": ".aws\/ecs-task-credentials.json",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "aws\/ecs\/task-credentials",
@@ -24122,7 +24122,7 @@
     {
         "endpoint": "backup.bak",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "backup_old.zip",
@@ -24132,7 +24132,7 @@
     {
         "endpoint": "db_backup.sql",
         "method": "GET",
-        "occurences": 34
+        "occurences": 35
     },
     {
         "endpoint": "db.dump",
@@ -24147,7 +24147,7 @@
     {
         "endpoint": "mysqldump.sql",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "pgsql.dump",
@@ -24162,7 +24162,7 @@
     {
         "endpoint": "database.bak",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "dump.bak",
@@ -24257,7 +24257,7 @@
     {
         "endpoint": "mysql.sql",
         "method": "GET",
-        "occurences": 28
+        "occurences": 29
     },
     {
         "endpoint": ".backup\/db.sql",
@@ -24307,7 +24307,7 @@
     {
         "endpoint": "aws_config.js",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "aws_keys.js",
@@ -24347,7 +24347,7 @@
     {
         "endpoint": ".env.json",
         "method": "GET",
-        "occurences": 111
+        "occurences": 113
     },
     {
         "endpoint": ".env.local.json",
@@ -24607,7 +24607,7 @@
     {
         "endpoint": "tmp\/.env",
         "method": "GET",
-        "occurences": 149
+        "occurences": 152
     },
     {
         "endpoint": "tmp\/backup.zip",
@@ -25442,12 +25442,12 @@
     {
         "endpoint": "config",
         "method": "GET",
-        "occurences": 22
+        "occurences": 23
     },
     {
         "endpoint": "credentials",
         "method": "GET",
-        "occurences": 78
+        "occurences": 79
     },
     {
         "endpoint": "aws\/credentials",
@@ -25462,7 +25462,7 @@
     {
         "endpoint": ".msmtprc",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "site\/default\/settings.php",
@@ -25477,12 +25477,12 @@
     {
         "endpoint": "app\/etc\/env.php",
         "method": "GET",
-        "occurences": 33
+        "occurences": 34
     },
     {
         "endpoint": "app\/etc\/local.xml",
         "method": "GET",
-        "occurences": 34
+        "occurences": 35
     },
     {
         "endpoint": "Application\/Common\/Conf\/config.php",
@@ -25602,7 +25602,7 @@
     {
         "endpoint": "app\/config\/parameters.yml",
         "method": "GET",
-        "occurences": 89
+        "occurences": 90
     },
     {
         "endpoint": "app\/config\/parameters.php",
@@ -25612,7 +25612,7 @@
     {
         "endpoint": "config\/settings.inc.php",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "config\/settings.old.php",
@@ -25642,7 +25642,7 @@
     {
         "endpoint": "configuration.php",
         "method": "GET",
-        "occurences": 76
+        "occurences": 77
     },
     {
         "endpoint": "conn.php",
@@ -25657,7 +25657,7 @@
     {
         "endpoint": "config.inc.php",
         "method": "GET",
-        "occurences": 24
+        "occurences": 25
     },
     {
         "endpoint": "data\/config.php",
@@ -25682,7 +25682,7 @@
     {
         "endpoint": "sites\/default\/settings.php",
         "method": "GET",
-        "occurences": 43
+        "occurences": 44
     },
     {
         "endpoint": "wa-config\/db.php",
@@ -25752,7 +25752,7 @@
     {
         "endpoint": "actuator\/heapdump",
         "method": "GET",
-        "occurences": 52
+        "occurences": 53
     },
     {
         "endpoint": "Telerik.Web.UI.DialogHandler.aspx",
@@ -25997,17 +25997,17 @@
     {
         "endpoint": "users.sql",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "data.sql",
         "method": "GET",
-        "occurences": 25
+        "occurences": 26
     },
     {
         "endpoint": "localhost.sql",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": "(.*)",
@@ -26042,7 +26042,7 @@
     {
         "endpoint": "config\/database.yml",
         "method": "GET",
-        "occurences": 95
+        "occurences": 96
     },
     {
         "endpoint": "src\/config.js",
@@ -26087,7 +26087,7 @@
     {
         "endpoint": "auth.json",
         "method": "GET",
-        "occurences": 93
+        "occurences": 94
     },
     {
         "endpoint": "helm\/values.yaml",
@@ -26102,7 +26102,7 @@
     {
         "endpoint": "env.backup",
         "method": "GET",
-        "occurences": 66
+        "occurences": 67
     },
     {
         "endpoint": "settings.bak",
@@ -26152,7 +26152,7 @@
     {
         "endpoint": "env.txt",
         "method": "GET",
-        "occurences": 62
+        "occurences": 64
     },
     {
         "endpoint": "prod.env",
@@ -26187,7 +26187,7 @@
     {
         "endpoint": "api\/v1\/.env",
         "method": "GET",
-        "occurences": 163
+        "occurences": 165
     },
     {
         "endpoint": "staging.env",
@@ -26207,7 +26207,7 @@
     {
         "endpoint": "storage\/logs\/laravel.log",
         "method": "GET",
-        "occurences": 202
+        "occurences": 204
     },
     {
         "endpoint": "storage\/framework\/sessions",
@@ -26232,7 +26232,7 @@
     {
         "endpoint": ".env.test",
         "method": "GET",
-        "occurences": 279
+        "occurences": 282
     },
     {
         "endpoint": "var\/logs\/dev.log",
@@ -26287,7 +26287,7 @@
     {
         "endpoint": "wp-content\/debug.log",
         "method": "GET",
-        "occurences": 102
+        "occurences": 103
     },
     {
         "endpoint": "wp-json\/wp\/v2\/users",
@@ -26317,7 +26317,7 @@
     {
         "endpoint": ".npmrc",
         "method": "GET",
-        "occurences": 231
+        "occurences": 233
     },
     {
         "endpoint": "server.js",
@@ -26347,7 +26347,7 @@
     {
         "endpoint": ".git\/packed-refs",
         "method": "GET",
-        "occurences": 53
+        "occurences": 54
     },
     {
         "endpoint": ".git\/branches",
@@ -26377,7 +26377,7 @@
     {
         "endpoint": ".ftpconfig",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "tools\/upload_ajax.ashx",
@@ -26392,12 +26392,12 @@
     {
         "endpoint": ".dockerignore",
         "method": "GET",
-        "occurences": 37
+        "occurences": 38
     },
     {
         "endpoint": "storage\/.env",
         "method": "GET",
-        "occurences": 187
+        "occurences": 190
     },
     {
         "endpoint": "alexuse.php",
@@ -26812,47 +26812,47 @@
     {
         "endpoint": ".env.config",
         "method": "GET",
-        "occurences": 56
+        "occurences": 57
     },
     {
         "endpoint": ".env.dev.local",
         "method": "GET",
-        "occurences": 94
+        "occurences": 95
     },
     {
         "endpoint": ".env.development.local",
         "method": "GET",
-        "occurences": 110
+        "occurences": 112
     },
     {
         "endpoint": ".env.live",
         "method": "GET",
-        "occurences": 188
+        "occurences": 191
     },
     {
         "endpoint": ".env.old",
         "method": "GET",
-        "occurences": 438
+        "occurences": 442
     },
     {
         "endpoint": ".env.prod.local",
         "method": "GET",
-        "occurences": 81
+        "occurences": 82
     },
     {
         "endpoint": ".env.production.local",
         "method": "GET",
-        "occurences": 174
+        "occurences": 176
     },
     {
         "endpoint": ".env.stage",
         "method": "GET",
-        "occurences": 246
+        "occurences": 249
     },
     {
         "endpoint": ".env.staging",
         "method": "GET",
-        "occurences": 363
+        "occurences": 367
     },
     {
         "endpoint": "index\/ajax\/lang",
@@ -29682,7 +29682,7 @@
     {
         "endpoint": "crm\/.env",
         "method": "GET",
-        "occurences": 165
+        "occurences": 168
     },
     {
         "endpoint": "demo\/.env",
@@ -29692,7 +29692,7 @@
     {
         "endpoint": "pinfo.php",
         "method": "GET",
-        "occurences": 202
+        "occurences": 204
     },
     {
         "endpoint": "urwyvrys.php",
@@ -29887,7 +29887,7 @@
     {
         "endpoint": "service\/.env",
         "method": "GET",
-        "occurences": 81
+        "occurences": 83
     },
     {
         "endpoint": "system\/.env",
@@ -29897,7 +29897,7 @@
     {
         "endpoint": "shop\/.env",
         "method": "GET",
-        "occurences": 130
+        "occurences": 132
     },
     {
         "endpoint": "blog1\/.env",
@@ -29907,7 +29907,7 @@
     {
         "endpoint": "site\/.env",
         "method": "GET",
-        "occurences": 198
+        "occurences": 200
     },
     {
         "endpoint": "home\/.env",
@@ -29917,7 +29917,7 @@
     {
         "endpoint": ".env1",
         "method": "GET",
-        "occurences": 66
+        "occurences": 67
     },
     {
         "endpoint": "website\/.env",
@@ -31252,17 +31252,17 @@
     {
         "endpoint": "portal\/.env",
         "method": "GET",
-        "occurences": 219
+        "occurences": 221
     },
     {
         "endpoint": "env\/.env",
         "method": "GET",
-        "occurences": 119
+        "occurences": 120
     },
     {
         "endpoint": "new\/.env",
         "method": "GET",
-        "occurences": 115
+        "occurences": 116
     },
     {
         "endpoint": "new\/.env.local",
@@ -31292,12 +31292,12 @@
     {
         "endpoint": "uploads\/.env",
         "method": "GET",
-        "occurences": 84
+        "occurences": 86
     },
     {
         "endpoint": "www\/.env",
         "method": "GET",
-        "occurences": 169
+        "occurences": 172
     },
     {
         "endpoint": "docker\/app\/.env",
@@ -31312,7 +31312,7 @@
     {
         "endpoint": "js\/.env",
         "method": "GET",
-        "occurences": 29
+        "occurences": 30
     },
     {
         "endpoint": "laravel\/core\/.env",
@@ -31322,7 +31322,7 @@
     {
         "endpoint": "mailer\/.env",
         "method": "GET",
-        "occurences": 95
+        "occurences": 97
     },
     {
         "endpoint": "nginx\/.env",
@@ -31387,17 +31387,17 @@
     {
         "endpoint": "sendgrid.env",
         "method": "GET",
-        "occurences": 142
+        "occurences": 143
     },
     {
         "endpoint": "cronlab\/.env",
         "method": "GET",
-        "occurences": 83
+        "occurences": 85
     },
     {
         "endpoint": "_phpinfo.php",
         "method": "GET",
-        "occurences": 117
+        "occurences": 119
     },
     {
         "endpoint": "_profiler\/phpinfo\/info.php",
@@ -31412,7 +31412,7 @@
     {
         "endpoint": "aws-secret.yaml",
         "method": "GET",
-        "occurences": 64
+        "occurences": 65
     },
     {
         "endpoint": "xampp\/phpinfo.php",
@@ -31547,7 +31547,7 @@
     {
         "endpoint": "wp-config",
         "method": "GET",
-        "occurences": 60
+        "occurences": 61
     },
     {
         "endpoint": "_next\/static\/chunks\/app",
@@ -33347,12 +33347,12 @@
     {
         "endpoint": "media\/.env",
         "method": "GET",
-        "occurences": 53
+        "occurences": 54
     },
     {
         "endpoint": "server\/.env",
         "method": "GET",
-        "occurences": 311
+        "occurences": 314
     },
     {
         "endpoint": "twilio\/.env",
@@ -33362,7 +33362,7 @@
     {
         "endpoint": "info",
         "method": "GET",
-        "occurences": 112
+        "occurences": 114
     },
     {
         "endpoint": "stage\/.env",
@@ -35802,7 +35802,7 @@
     {
         "endpoint": "server-info.php",
         "method": "GET",
-        "occurences": 152
+        "occurences": 154
     },
     {
         "endpoint": "@vite\/env",
@@ -35817,12 +35817,12 @@
     {
         "endpoint": "bitbucket-pipelines.yml",
         "method": "GET",
-        "occurences": 40
+        "occurences": 41
     },
     {
         "endpoint": "ftpsync.settings",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "connectfourthegametm",
@@ -37607,12 +37607,12 @@
     {
         "endpoint": "deployment-config.json",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "sftp.json",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": "config\/configuration.yml",
@@ -37622,12 +37622,12 @@
     {
         "endpoint": "config\/databases.yml",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "application.properties",
         "method": "GET",
-        "occurences": 105
+        "occurences": 106
     },
     {
         "endpoint": "etc\/postfix\/main.cf",
@@ -37697,12 +37697,12 @@
     {
         "endpoint": ".env_sample",
         "method": "GET",
-        "occurences": 110
+        "occurences": 111
     },
     {
         "endpoint": ".git\/COMMIT_EDITMSG",
         "method": "GET",
-        "occurences": 42
+        "occurences": 43
     },
     {
         "endpoint": ".git\/FETCH_HEAD",
@@ -37862,7 +37862,7 @@
     {
         "endpoint": "apps\/.env",
         "method": "GET",
-        "occurences": 214
+        "occurences": 216
     },
     {
         "endpoint": "backend\/config\/default.yml",
@@ -37897,7 +37897,7 @@
     {
         "endpoint": "config.env",
         "method": "GET",
-        "occurences": 169
+        "occurences": 170
     },
     {
         "endpoint": "config\/application.yml",
@@ -37907,7 +37907,7 @@
     {
         "endpoint": "config\/aws.yml",
         "method": "GET",
-        "occurences": 73
+        "occurences": 74
     },
     {
         "endpoint": "elfinder\/elfinder.html",
@@ -38252,7 +38252,7 @@
     {
         "endpoint": "file-manager\/initialize",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "lufix.php\/lv.php",
@@ -38262,7 +38262,7 @@
     {
         "endpoint": "resources\/.env",
         "method": "GET",
-        "occurences": 69
+        "occurences": 71
     },
     {
         "endpoint": "runtime-env.js",
@@ -38272,7 +38272,7 @@
     {
         "endpoint": "aws-exports.js",
         "method": "GET",
-        "occurences": 43
+        "occurences": 44
     },
     {
         "endpoint": "firebase-config.js",
@@ -38457,7 +38457,7 @@
     {
         "endpoint": "database_credentials.inc",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "backup_20253804.7z",
@@ -38522,7 +38522,7 @@
     {
         "endpoint": ".github\/workflows\/ci.yml",
         "method": "GET",
-        "occurences": 58
+        "occurences": 59
     },
     {
         "endpoint": "administrator.7z",
@@ -38642,7 +38642,7 @@
     {
         "endpoint": ".github\/workflows\/main.yml",
         "method": "GET",
-        "occurences": 53
+        "occurences": 54
     },
     {
         "endpoint": "db_backup.zip",
@@ -38657,7 +38657,7 @@
     {
         "endpoint": "data.zip",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": "user_data.zip",
@@ -38677,7 +38677,7 @@
     {
         "endpoint": "dump.zip",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": ".github\/workflows\/main.yaml",
@@ -38727,7 +38727,7 @@
     {
         "endpoint": "db.zip",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "dump_20253804.zip",
@@ -38807,7 +38807,7 @@
     {
         "endpoint": "parameters.yml",
         "method": "GET",
-        "occurences": 61
+        "occurences": 62
     },
     {
         "endpoint": "data.7z",
@@ -38817,7 +38817,7 @@
     {
         "endpoint": "backup.7z",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "sql_backup.7z",
@@ -39147,7 +39147,7 @@
     {
         "endpoint": "backup.rar",
         "method": "GET",
-        "occurences": 27
+        "occurences": 28
     },
     {
         "endpoint": "dump_20253804.rar",
@@ -39667,7 +39667,7 @@
     {
         "endpoint": "secrets.yml",
         "method": "GET",
-        "occurences": 174
+        "occurences": 175
     },
     {
         "endpoint": "mysql_backup.tar.gz",
@@ -39762,7 +39762,7 @@
     {
         "endpoint": "database.yml",
         "method": "GET",
-        "occurences": 41
+        "occurences": 42
     },
     {
         "endpoint": "wordpress_backup.tar.bz2",
@@ -40162,7 +40162,7 @@
     {
         "endpoint": "database.sqlite",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "backup_20253804.sqlite",
@@ -40232,7 +40232,7 @@
     {
         "endpoint": "db.sqlite",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "magento_backup.sqlite",
@@ -40867,7 +40867,7 @@
     {
         "endpoint": "dump.sql.gz",
         "method": "GET",
-        "occurences": 16
+        "occurences": 17
     },
     {
         "endpoint": "2025.sql.bz2",
@@ -40887,7 +40887,7 @@
     {
         "endpoint": "mysql.sql.gz",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "backup\/phpinfo.php",
@@ -40917,7 +40917,7 @@
     {
         "endpoint": "database.sql.gz",
         "method": "GET",
-        "occurences": 16
+        "occurences": 17
     },
     {
         "endpoint": "production_db.sql.gz",
@@ -40927,7 +40927,7 @@
     {
         "endpoint": "db_backup.sql.gz",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "joomla_backup.sql.rar",
@@ -40947,7 +40947,7 @@
     {
         "endpoint": "db.sql.gz",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "site_backup.sql.rar",
@@ -40987,7 +40987,7 @@
     {
         "endpoint": "backup.sql.gz",
         "method": "GET",
-        "occurences": 37
+        "occurences": 38
     },
     {
         "endpoint": "mysql.sql.rar",
@@ -41307,7 +41307,7 @@
     {
         "endpoint": "dev\/phpinfo.php",
         "method": "GET",
-        "occurences": 77
+        "occurences": 79
     },
     {
         "endpoint": "joomla_backup.sql.tar.gz",
@@ -41367,7 +41367,7 @@
     {
         "endpoint": "config.inc.php.bak",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "site_backup.sql.zip",
@@ -41412,7 +41412,7 @@
     {
         "endpoint": "backup.sql.zip",
         "method": "GET",
-        "occurences": 19
+        "occurences": 20
     },
     {
         "endpoint": "mysqldump.sql.zip",
@@ -41777,7 +41777,7 @@
     {
         "endpoint": "old_phpinfo.php",
         "method": "GET",
-        "occurences": 74
+        "occurences": 76
     },
     {
         "endpoint": "config.inc.php-bak",
@@ -41802,7 +41802,7 @@
     {
         "endpoint": "phpversion.php",
         "method": "GET",
-        "occurences": 84
+        "occurences": 86
     },
     {
         "endpoint": "config.inc.php-old",
@@ -42182,7 +42182,7 @@
     {
         "endpoint": "aws.env",
         "method": "GET",
-        "occurences": 45
+        "occurences": 46
     },
     {
         "endpoint": "config\/constants.js",
@@ -42227,7 +42227,7 @@
     {
         "endpoint": "kyc\/.env",
         "method": "GET",
-        "occurences": 59
+        "occurences": 60
     },
     {
         "endpoint": "laravel\/public",
@@ -42757,7 +42757,7 @@
     {
         "endpoint": "public_html.zip",
         "method": "GET",
-        "occurences": 31
+        "occurences": 32
     },
     {
         "endpoint": "rk1.php",
@@ -42802,7 +42802,7 @@
     {
         "endpoint": "asset\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "js\/filemanager\/dialog.php",
@@ -43237,12 +43237,12 @@
     {
         "endpoint": ".bash_history",
         "method": "GET",
-        "occurences": 31
+        "occurences": 32
     },
     {
         "endpoint": ".ssh\/authorized_keys",
         "method": "GET",
-        "occurences": 84
+        "occurences": 85
     },
     {
         "endpoint": "themes\/twentytwentytwo\/index.php",
@@ -43282,12 +43282,12 @@
     {
         "endpoint": ".env.zip",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": ".hg\/hgrc",
         "method": "GET",
-        "occurences": 42
+        "occurences": 43
     },
     {
         "endpoint": ".history",
@@ -43302,17 +43302,17 @@
     {
         "endpoint": ".mysql_history",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": ".netrc",
         "method": "GET",
-        "occurences": 68
+        "occurences": 69
     },
     {
         "endpoint": ".pgpass",
         "method": "GET",
-        "occurences": 48
+        "occurences": 49
     },
     {
         "endpoint": ".smtp-credentials",
@@ -43332,12 +43332,12 @@
     {
         "endpoint": ".zsh_history",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": "access.log",
         "method": "GET",
-        "occurences": 19
+        "occurences": 20
     },
     {
         "endpoint": "actuator\/health",
@@ -43582,7 +43582,7 @@
     {
         "endpoint": "aws-config.json",
         "method": "GET",
-        "occurences": 19
+        "occurences": 20
     },
     {
         "endpoint": "aws.yaml",
@@ -43592,7 +43592,7 @@
     {
         "endpoint": "aws\/.env",
         "method": "GET",
-        "occurences": 70
+        "occurences": 71
     },
     {
         "endpoint": "backup\/backup.tar.gz",
@@ -43692,7 +43692,7 @@
     {
         "endpoint": "config.php.bak",
         "method": "GET",
-        "occurences": 115
+        "occurences": 117
     },
     {
         "endpoint": "config\/.env.bak",
@@ -43837,7 +43837,7 @@
     {
         "endpoint": "config\/mail.php",
         "method": "GET",
-        "occurences": 45
+        "occurences": 46
     },
     {
         "endpoint": "config\/mailer.php",
@@ -44072,7 +44072,7 @@
     {
         "endpoint": "db.bak",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "debug.js",
@@ -44242,7 +44242,7 @@
     {
         "endpoint": "site.sql",
         "method": "GET",
-        "occurences": 16
+        "occurences": 17
     },
     {
         "endpoint": "site.tar.gz",
@@ -44447,7 +44447,7 @@
     {
         "endpoint": "src\/.env",
         "method": "GET",
-        "occurences": 313
+        "occurences": 316
     },
     {
         "endpoint": "src\/.env.bak",
@@ -44622,7 +44622,7 @@
     {
         "endpoint": "web.zip",
         "method": "GET",
-        "occurences": 32
+        "occurences": 33
     },
     {
         "endpoint": "web\/.env.bak",
@@ -44947,17 +44947,17 @@
     {
         "endpoint": "client\/.env",
         "method": "GET",
-        "occurences": 154
+        "occurences": 156
     },
     {
         "endpoint": "frontend\/.env",
         "method": "GET",
-        "occurences": 223
+        "occurences": 225
     },
     {
         "endpoint": ".env.dist",
         "method": "GET",
-        "occurences": 205
+        "occurences": 209
     },
     {
         "endpoint": "api\/config.php",
@@ -45007,7 +45007,7 @@
     {
         "endpoint": "test\/phpinfo.php",
         "method": "GET",
-        "occurences": 86
+        "occurences": 88
     },
     {
         "endpoint": "private\/config.php",
@@ -45027,17 +45027,17 @@
     {
         "endpoint": "administrator\/.env",
         "method": "GET",
-        "occurences": 101
+        "occurences": 103
     },
     {
         "endpoint": "cms\/.env",
         "method": "GET",
-        "occurences": 158
+        "occurences": 161
     },
     {
         "endpoint": "dashboard\/.env",
         "method": "GET",
-        "occurences": 130
+        "occurences": 132
     },
     {
         "endpoint": "deployment\/.env",
@@ -45372,7 +45372,7 @@
     {
         "endpoint": "site.zip",
         "method": "GET",
-        "occurences": 26
+        "occurences": 27
     },
     {
         "endpoint": "admin\/editor\/filemanager\/dialog.php",
@@ -45392,7 +45392,7 @@
     {
         "endpoint": "admin\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "admin\/global\/plugins\/filemanager\/dialog.php",
@@ -46502,7 +46502,7 @@
     {
         "endpoint": "secrets.env",
         "method": "GET",
-        "occurences": 97
+        "occurences": 98
     },
     {
         "endpoint": "images\/.env",
@@ -46512,7 +46512,7 @@
     {
         "endpoint": ".env.save.1",
         "method": "GET",
-        "occurences": 44
+        "occurences": 45
     },
     {
         "endpoint": "laravael\/core\/.env",
@@ -47277,7 +47277,7 @@
     {
         "endpoint": "webshell.php",
         "method": "GET",
-        "occurences": 81
+        "occurences": 82
     },
     {
         "endpoint": "elfinder\/connectors\/php\/connector.php",
@@ -48017,7 +48017,7 @@
     {
         "endpoint": ".env.sample",
         "method": "GET",
-        "occurences": 177
+        "occurences": 180
     },
     {
         "endpoint": "frontend_dev.php",
@@ -48522,7 +48522,7 @@
     {
         "endpoint": ".sh_history",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "img\/about",
@@ -48582,7 +48582,7 @@
     {
         "endpoint": ".env.testing",
         "method": "GET",
-        "occurences": 135
+        "occurences": 136
     },
     {
         "endpoint": "..%5c..%5c..%5c..%5c..%5c..%5cvar\/log\/apache2\/access.log",
@@ -50297,7 +50297,7 @@
     {
         "endpoint": "docker-compose.prod.yml",
         "method": "GET",
-        "occurences": 63
+        "occurences": 64
     },
     {
         "endpoint": "docker-compose.dev.yml",
@@ -50307,7 +50307,7 @@
     {
         "endpoint": "Procfile",
         "method": "GET",
-        "occurences": 16
+        "occurences": 17
     },
     {
         "endpoint": "storage\/logs\/error.log",
@@ -50322,7 +50322,7 @@
     {
         "endpoint": "error_log",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "php_error_log",
@@ -50442,7 +50442,7 @@
     {
         "endpoint": ".idea\/workspace.xml",
         "method": "GET",
-        "occurences": 32
+        "occurences": 33
     },
     {
         "endpoint": ".vscode\/settings.json",
@@ -52352,12 +52352,12 @@
     {
         "endpoint": "public_html\/.env",
         "method": "GET",
-        "occurences": 91
+        "occurences": 93
     },
     {
         "endpoint": "en\/.env",
         "method": "GET",
-        "occurences": 86
+        "occurences": 89
     },
     {
         "endpoint": "app\/backend\/phpinfo.php",
@@ -52422,7 +52422,7 @@
     {
         "endpoint": "live\/.env",
         "method": "GET",
-        "occurences": 72
+        "occurences": 74
     },
     {
         "endpoint": "info3.php",
@@ -52977,7 +52977,7 @@
     {
         "endpoint": ".env.www",
         "method": "GET",
-        "occurences": 54
+        "occurences": 55
     },
     {
         "endpoint": "secret_keys.php",
@@ -54347,7 +54347,7 @@
     {
         "endpoint": ".env.docker.dev",
         "method": "GET",
-        "occurences": 26
+        "occurences": 27
     },
     {
         "endpoint": ".env.sample.php",
@@ -54357,7 +54357,7 @@
     {
         "endpoint": ".env.test.local",
         "method": "GET",
-        "occurences": 32
+        "occurences": 33
     },
     {
         "endpoint": "backup\/.env.staging",
@@ -54557,7 +54557,7 @@
     {
         "endpoint": "project\/.env",
         "method": "GET",
-        "occurences": 140
+        "occurences": 142
     },
     {
         "endpoint": "project\/.env.staging",
@@ -54582,7 +54582,7 @@
     {
         "endpoint": "current\/.env",
         "method": "GET",
-        "occurences": 83
+        "occurences": 85
     },
     {
         "endpoint": "current\/.env.local",
@@ -54702,7 +54702,7 @@
     {
         "endpoint": "qa\/.env",
         "method": "GET",
-        "occurences": 58
+        "occurences": 59
     },
     {
         "endpoint": "qa\/.env.local",
@@ -54907,12 +54907,12 @@
     {
         "endpoint": ".environment",
         "method": "GET",
-        "occurences": 26
+        "occurences": 27
     },
     {
         "endpoint": ".envrc",
         "method": "GET",
-        "occurences": 73
+        "occurences": 74
     },
     {
         "endpoint": ".gitlab-ci\/.env",
@@ -57337,7 +57337,7 @@
     {
         "endpoint": ".env",
         "method": "HEAD",
-        "occurences": 22
+        "occurences": 23
     },
     {
         "endpoint": "wallet\/log.txt",
@@ -57422,7 +57422,7 @@
     {
         "endpoint": "website.zip",
         "method": "GET",
-        "occurences": 28
+        "occurences": 29
     },
     {
         "endpoint": "restore\/backup.sql.tar",
@@ -58472,47 +58472,47 @@
     {
         "endpoint": "assets\/admin\/tinymce\/plugins\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "assets\/admin\/js\/tinymce\/plugins\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "tinymce\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "js\/tinymce4\/plugins\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "filemanager\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "tinymce\/plugins\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "phpformbuilder\/plugins\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "scripts\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "assets\/tinymce\/plugins\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "bak\/directory.tar.gz",
@@ -58882,17 +58882,17 @@
     {
         "endpoint": "lib\/.env",
         "method": "GET",
-        "occurences": 131
+        "occurences": 134
     },
     {
         "endpoint": "lab\/.env",
         "method": "GET",
-        "occurences": 84
+        "occurences": 87
     },
     {
         "endpoint": "core\/app\/.env",
         "method": "GET",
-        "occurences": 83
+        "occurences": 85
     },
     {
         "endpoint": "core\/Datavase\/.env",
@@ -58902,42 +58902,42 @@
     {
         "endpoint": "database\/.env",
         "method": "GET",
-        "occurences": 120
+        "occurences": 122
     },
     {
         "endpoint": "assets\/.env",
         "method": "GET",
-        "occurences": 163
+        "occurences": 165
     },
     {
         "endpoint": "sitemaps\/.env",
         "method": "GET",
-        "occurences": 77
+        "occurences": 79
     },
     {
         "endpoint": "saas\/.env",
         "method": "GET",
-        "occurences": 78
+        "occurences": 80
     },
     {
         "endpoint": "psnlink\/.env",
         "method": "GET",
-        "occurences": 80
+        "occurences": 82
     },
     {
         "endpoint": "exapi\/.env",
         "method": "GET",
-        "occurences": 80
+        "occurences": 82
     },
     {
         "endpoint": "tools\/.env",
         "method": "GET",
-        "occurences": 82
+        "occurences": 84
     },
     {
         "endpoint": "v1\/.env",
         "method": "GET",
-        "occurences": 188
+        "occurences": 191
     },
     {
         "endpoint": "old\/www.sql",
@@ -59677,52 +59677,52 @@
     {
         "endpoint": "js\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "core\/scripts\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "components\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "admin\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "asset\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "ckeditor\/plugins\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "lib\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "assets\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "assets\/plugins\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "admin\/ckeditor\/plugins\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "resources\/admin\/Editor\/kcfinder\/upload.php",
@@ -59732,37 +59732,37 @@
     {
         "endpoint": "js\/tinymce\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "ckeditor\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "core\/scripts\/wysiwyg\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 5
     },
     {
         "endpoint": "admin\/ckeditor\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "plugins\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "assets\/js\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "haczsusv.php",
@@ -60637,7 +60637,7 @@
     {
         "endpoint": "Properties\/launchSettings.json",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "app\/etc\/config.php",
@@ -60662,7 +60662,7 @@
     {
         "endpoint": ".docker\/config.json",
         "method": "GET",
-        "occurences": 180
+        "occurences": 182
     },
     {
         "endpoint": "config\/local.json",
@@ -61252,7 +61252,7 @@
     {
         "endpoint": "media\/filemanager\/dialog.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "wp-content\/themes\/style.php",
@@ -61287,7 +61287,7 @@
     {
         "endpoint": ".env-sample",
         "method": "GET",
-        "occurences": 49
+        "occurences": 50
     },
     {
         "endpoint": "env.json",
@@ -61297,7 +61297,7 @@
     {
         "endpoint": "shared\/.env",
         "method": "GET",
-        "occurences": 129
+        "occurences": 131
     },
     {
         "endpoint": "src\/config\/environment.json",
@@ -61312,7 +61312,7 @@
     {
         "endpoint": ".env.project",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": ".env.travis",
@@ -61427,7 +61427,7 @@
     {
         "endpoint": "jquery\/kcfinder\/upload.php",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "register-2",
@@ -61782,32 +61782,32 @@
     {
         "endpoint": "images\/images\/images\/cache.php",
         "method": "GET",
-        "occurences": 24
+        "occurences": 25
     },
     {
         "endpoint": "images\/images\/images\/images\/cache.php",
         "method": "GET",
-        "occurences": 25
+        "occurences": 26
     },
     {
         "endpoint": "images\/images\/images\/images\/images\/cache.php",
         "method": "GET",
-        "occurences": 25
+        "occurences": 26
     },
     {
         "endpoint": "images\/images\/images\/images\/images\/images\/cache.php",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": "images\/images\/images\/images\/images\/images\/images\/cache.php",
         "method": "GET",
-        "occurences": 34
+        "occurences": 35
     },
     {
         "endpoint": "images\/images\/images\/images\/images\/images\/images\/images\/cache.php",
         "method": "GET",
-        "occurences": 33
+        "occurences": 34
     },
     {
         "endpoint": "images\/images\/images\/images\/images\/images\/images\/images\/images\/cache.php",
@@ -64472,7 +64472,7 @@
     {
         "endpoint": "wp-sitemap.xml",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "oxse.php",
@@ -65187,7 +65187,7 @@
     {
         "endpoint": "secrets",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": "home-page",
@@ -65297,7 +65297,7 @@
     {
         "endpoint": "backups",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "card",
@@ -66437,7 +66437,7 @@
     {
         "endpoint": ".well-known\/passkey-endpoints",
         "method": "GET",
-        "occurences": 75
+        "occurences": 77
     },
     {
         "endpoint": "components\/com_facileforms\/libraries\/jquery\/tooltip.js",
@@ -67687,7 +67687,7 @@
     {
         "endpoint": ".env.docker",
         "method": "GET",
-        "occurences": 214
+        "occurences": 217
     },
     {
         "endpoint": "admin-app\/.env",
@@ -67697,7 +67697,7 @@
     {
         "endpoint": ".env-example",
         "method": "GET",
-        "occurences": 49
+        "occurences": 50
     },
     {
         "endpoint": "ze.php",
@@ -68102,7 +68102,7 @@
     {
         "endpoint": "logs\/access.log",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": "wp-logiin.php",
@@ -68112,12 +68112,12 @@
     {
         "endpoint": "aws-config.js",
         "method": "GET",
-        "occurences": 55
+        "occurences": 56
     },
     {
         "endpoint": "aws.config.js",
         "method": "GET",
-        "occurences": 50
+        "occurences": 51
     },
     {
         "endpoint": "%22https:\/naamloos.dev\/build\/assets\/app-g-C5jmaF.js%22",
@@ -68162,17 +68162,17 @@
     {
         "endpoint": ".env.orig",
         "method": "GET",
-        "occurences": 56
+        "occurences": 57
     },
     {
         "endpoint": ".env.swp",
         "method": "GET",
-        "occurences": 188
+        "occurences": 192
     },
     {
         "endpoint": ".env.tmp",
         "method": "GET",
-        "occurences": 31
+        "occurences": 32
     },
     {
         "endpoint": "api\/.env.save",
@@ -68622,7 +68622,7 @@
     {
         "endpoint": "tmp\/phpinfo.php",
         "method": "GET",
-        "occurences": 69
+        "occurences": 71
     },
     {
         "endpoint": "scripts\/phpinfo.php.save",
@@ -69082,12 +69082,12 @@
     {
         "endpoint": ".env.remote",
         "method": "GET",
-        "occurences": 87
+        "occurences": 90
     },
     {
         "endpoint": "php-cgi\/php-cgi.exe",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "php\/php-cgi.exe",
@@ -69097,7 +69097,7 @@
     {
         "endpoint": "cgi-bin\/php-cgi.exe",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "php-cgi.exe",
@@ -69452,12 +69452,12 @@
     {
         "endpoint": ".env.1",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": ".env.2",
         "method": "GET",
-        "occurences": 34
+        "occurences": 35
     },
     {
         "endpoint": "s3.yml",
@@ -69472,7 +69472,7 @@
     {
         "endpoint": "gcp-credentials.json",
         "method": "GET",
-        "occurences": 139
+        "occurences": 140
     },
     {
         "endpoint": "azure.json",
@@ -69482,7 +69482,7 @@
     {
         "endpoint": ".azure\/credentials",
         "method": "GET",
-        "occurences": 24
+        "occurences": 25
     },
     {
         "endpoint": "apikeys.json",
@@ -69507,7 +69507,7 @@
     {
         "endpoint": ".secrets",
         "method": "GET",
-        "occurences": 16
+        "occurences": 17
     },
     {
         "endpoint": "api\/config",
@@ -69572,7 +69572,7 @@
     {
         "endpoint": "errors.log",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "php_error.log",
@@ -69652,17 +69652,17 @@
     {
         "endpoint": "upload\/server\/php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "admin\/server\/php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "fileupload\/server\/php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "server\/php",
@@ -69672,7 +69672,7 @@
     {
         "endpoint": "assets\/global\/plugins\/jquery-file-upload\/server\/php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "admin\/tools\/assets\/jquery-file-upload\/server\/php",
@@ -69682,12 +69682,12 @@
     {
         "endpoint": "assets\/jquery-file-upload\/server\/php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "assets\/plugins\/jquery-file-upload\/server\/php",
         "method": "GET",
-        "occurences": 1
+        "occurences": 3
     },
     {
         "endpoint": "admin\/assets\/vendor\/jquery.filer\/index.html",
@@ -69847,12 +69847,12 @@
     {
         "endpoint": "config.rb",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "config.properties",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "settings.rb",
@@ -69872,7 +69872,7 @@
     {
         "endpoint": "aws-credentials.json",
         "method": "GET",
-        "occurences": 24
+        "occurences": 25
     },
     {
         "endpoint": "aws-keys.json",
@@ -70057,7 +70057,7 @@
     {
         "endpoint": "secrets.py",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "django.env",
@@ -70172,7 +70172,7 @@
     {
         "endpoint": "config\/env.js",
         "method": "GET",
-        "occurences": 21
+        "occurences": 22
     },
     {
         "endpoint": "secrets.js",
@@ -70597,7 +70597,7 @@
     {
         "endpoint": "credentials.js",
         "method": "GET",
-        "occurences": 29
+        "occurences": 30
     },
     {
         "endpoint": "api-keys.js",
@@ -70677,7 +70677,7 @@
     {
         "endpoint": ".ssh\/known_hosts",
         "method": "GET",
-        "occurences": 72
+        "occurences": 73
     },
     {
         "endpoint": "*.p12",
@@ -70697,7 +70697,7 @@
     {
         "endpoint": ".ssh\/id_dsa",
         "method": "GET",
-        "occurences": 69
+        "occurences": 70
     },
     {
         "endpoint": "private.key",
@@ -70777,7 +70777,7 @@
     {
         "endpoint": ".env.postmark",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "ghreshttryu.php",
@@ -70797,7 +70797,7 @@
     {
         "endpoint": ".env.aws",
         "method": "GET",
-        "occurences": 99
+        "occurences": 100
     },
     {
         "endpoint": "install.ph",
@@ -71027,12 +71027,12 @@
     {
         "endpoint": ".env.heroku",
         "method": "GET",
-        "occurences": 12
+        "occurences": 14
     },
     {
         "endpoint": ".env.vault",
         "method": "GET",
-        "occurences": 33
+        "occurences": 34
     },
     {
         "endpoint": ".env.sentry",
@@ -71042,7 +71042,7 @@
     {
         "endpoint": ".env.openai",
         "method": "GET",
-        "occurences": 43
+        "occurences": 44
     },
     {
         "endpoint": ".env.google",
@@ -71422,7 +71422,7 @@
     {
         "endpoint": "google-credentials.json",
         "method": "GET",
-        "occurences": 126
+        "occurences": 127
     },
     {
         "endpoint": "gcp-key.json",
@@ -72127,7 +72127,7 @@
     {
         "endpoint": ".env.mail",
         "method": "GET",
-        "occurences": 47
+        "occurences": 48
     },
     {
         "endpoint": "includes.php",
@@ -72422,7 +72422,7 @@
     {
         "endpoint": ".env.txt",
         "method": "GET",
-        "occurences": 139
+        "occurences": 141
     },
     {
         "endpoint": ".env.log",
@@ -72442,7 +72442,7 @@
     {
         "endpoint": "terraform.tfvars",
         "method": "GET",
-        "occurences": 95
+        "occurences": 96
     },
     {
         "endpoint": "config\/settings.js",
@@ -75002,7 +75002,7 @@
     {
         "endpoint": "terraform.tfstate.backup",
         "method": "GET",
-        "occurences": 78
+        "occurences": 79
     },
     {
         "endpoint": ".terraform\/terraform.tfstate",
@@ -75052,7 +75052,7 @@
     {
         "endpoint": "actuator\/configprops",
         "method": "GET",
-        "occurences": 90
+        "occurences": 92
     },
     {
         "endpoint": "actuator\/mappings",
@@ -75097,7 +75097,7 @@
     {
         "endpoint": "google-services.json",
         "method": "GET",
-        "occurences": 94
+        "occurences": 95
     },
     {
         "endpoint": "firebase-adminsdk.json",
@@ -75117,7 +75117,7 @@
     {
         "endpoint": ".bzr\/branch\/branch.conf",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "nginx_status",
@@ -75867,7 +75867,7 @@
     {
         "endpoint": "sse",
         "method": "GET",
-        "occurences": 140
+        "occurences": 141
     },
     {
         "endpoint": "win.php",
@@ -75957,7 +75957,7 @@
     {
         "endpoint": "ci\/.env",
         "method": "GET",
-        "occurences": 52
+        "occurences": 53
     },
     {
         "endpoint": ".env_16",
@@ -75972,7 +75972,7 @@
     {
         "endpoint": ".idea\/dataSources.xml",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "log\/.env",
@@ -76142,7 +76142,7 @@
     {
         "endpoint": "var\/.env",
         "method": "GET",
-        "occurences": 79
+        "occurences": 80
     },
     {
         "endpoint": ".env.006",
@@ -76222,12 +76222,12 @@
     {
         "endpoint": "environment",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "internal\/.env",
         "method": "GET",
-        "occurences": 111
+        "occurences": 113
     },
     {
         "endpoint": ".env.2026-01",
@@ -76292,7 +76292,7 @@
     {
         "endpoint": "store\/.env",
         "method": "GET",
-        "occurences": 111
+        "occurences": 113
     },
     {
         "endpoint": "planetscale\/.env",
@@ -76332,7 +76332,7 @@
     {
         "endpoint": "temp\/.env",
         "method": "GET",
-        "occurences": 107
+        "occurences": 109
     },
     {
         "endpoint": "configuration\/.env",
@@ -76397,7 +76397,7 @@
     {
         "endpoint": ".env.5",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".env.bak5",
@@ -76437,7 +76437,7 @@
     {
         "endpoint": ".env.3",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".env.old1",
@@ -76502,7 +76502,7 @@
     {
         "endpoint": "gcp\/.env",
         "method": "GET",
-        "occurences": 50
+        "occurences": 51
     },
     {
         "endpoint": ".env_backup",
@@ -76532,7 +76532,7 @@
     {
         "endpoint": "shopify\/.env",
         "method": "GET",
-        "occurences": 62
+        "occurences": 64
     },
     {
         "endpoint": ".env.202509",
@@ -76627,7 +76627,7 @@
     {
         "endpoint": ".aws\/.env",
         "method": "GET",
-        "occurences": 39
+        "occurences": 40
     },
     {
         "endpoint": ".env.2025-12",
@@ -76672,7 +76672,7 @@
     {
         "endpoint": "graphql\/.env",
         "method": "GET",
-        "occurences": 94
+        "occurences": 96
     },
     {
         "endpoint": ".env.2025-06",
@@ -76722,7 +76722,7 @@
     {
         "endpoint": "dist\/.env",
         "method": "GET",
-        "occurences": 134
+        "occurences": 136
     },
     {
         "endpoint": ".env.202403",
@@ -76742,12 +76742,12 @@
     {
         "endpoint": ".docker.env",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": ".env.backup1",
         "method": "GET",
-        "occurences": 50
+        "occurences": 51
     },
     {
         "endpoint": ".env.2024-09",
@@ -76877,7 +76877,7 @@
     {
         "endpoint": "build\/.env",
         "method": "GET",
-        "occurences": 137
+        "occurences": 139
     },
     {
         "endpoint": ".vercel\/project.env",
@@ -76897,7 +76897,7 @@
     {
         "endpoint": ".env.4",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".env.old4",
@@ -76982,7 +76982,7 @@
     {
         "endpoint": ".env_1",
         "method": "GET",
-        "occurences": 62
+        "occurences": 63
     },
     {
         "endpoint": ".env.bak1",
@@ -77037,7 +77037,7 @@
     {
         "endpoint": ".env.backup2",
         "method": "GET",
-        "occurences": 50
+        "occurences": 51
     },
     {
         "endpoint": ".env.v3",
@@ -77062,7 +77062,7 @@
     {
         "endpoint": "htdocs\/.env",
         "method": "GET",
-        "occurences": 75
+        "occurences": 77
     },
     {
         "endpoint": ".env.old5",
@@ -77112,7 +77112,7 @@
     {
         "endpoint": "magento\/.env",
         "method": "GET",
-        "occurences": 62
+        "occurences": 64
     },
     {
         "endpoint": ".netlify\/.env",
@@ -77297,7 +77297,7 @@
     {
         "endpoint": "deploy\/.env",
         "method": "GET",
-        "occurences": 121
+        "occurences": 123
     },
     {
         "endpoint": ".config\/.env",
@@ -77317,12 +77317,12 @@
     {
         "endpoint": "panel\/.env",
         "method": "GET",
-        "occurences": 119
+        "occurences": 122
     },
     {
         "endpoint": "rest\/.env",
         "method": "GET",
-        "occurences": 97
+        "occurences": 99
     },
     {
         "endpoint": ".env_12",
@@ -77352,7 +77352,7 @@
     {
         "endpoint": "api\/v2\/.env",
         "method": "GET",
-        "occurences": 115
+        "occurences": 117
     },
     {
         "endpoint": ".env.17",
@@ -77427,7 +77427,7 @@
     {
         "endpoint": "wp\/.env",
         "method": "GET",
-        "occurences": 100
+        "occurences": 103
     },
     {
         "endpoint": ".vercel\/.env",
@@ -77437,7 +77437,7 @@
     {
         "endpoint": "express\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "packages\/.env",
@@ -77447,7 +77447,7 @@
     {
         "endpoint": "drupal\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "phpinfo-2.php",
@@ -77472,7 +77472,7 @@
     {
         "endpoint": "html\/.env",
         "method": "GET",
-        "occurences": 84
+        "occurences": 86
     },
     {
         "endpoint": "phpi.php",
@@ -77502,7 +77502,7 @@
     {
         "endpoint": ".env.copy",
         "method": "GET",
-        "occurences": 42
+        "occurences": 43
     },
     {
         "endpoint": ".circleci\/.env",
@@ -77527,7 +77527,7 @@
     {
         "endpoint": "prestashop\/.env",
         "method": "GET",
-        "occurences": 62
+        "occurences": 64
     },
     {
         "endpoint": "api\/v3\/.env",
@@ -77542,7 +77542,7 @@
     {
         "endpoint": ".drone.yml",
         "method": "GET",
-        "occurences": 32
+        "occurences": 33
     },
     {
         "endpoint": "astro\/.env",
@@ -77557,7 +77557,7 @@
     {
         "endpoint": ".env.template",
         "method": "GET",
-        "occurences": 68
+        "occurences": 69
     },
     {
         "endpoint": "common\/.env",
@@ -77577,7 +77577,7 @@
     {
         "endpoint": "server-status.php",
         "method": "GET",
-        "occurences": 67
+        "occurences": 69
     },
     {
         "endpoint": ".vite\/manifest.json",
@@ -77587,7 +77587,7 @@
     {
         "endpoint": "v3\/.env",
         "method": "GET",
-        "occurences": 77
+        "occurences": 80
     },
     {
         "endpoint": "_next\/static\/chunks\/0.js",
@@ -77607,7 +77607,7 @@
     {
         "endpoint": ".env.defaults",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "charts\/.env",
@@ -77647,7 +77647,7 @@
     {
         "endpoint": ".env.default",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "workbox.js",
@@ -77687,7 +77687,7 @@
     {
         "endpoint": "application.env",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "firebase\/.env",
@@ -77697,7 +77697,7 @@
     {
         "endpoint": "wp-config.txt",
         "method": "GET",
-        "occurences": 54
+        "occurences": 55
     },
     {
         "endpoint": ".env_14",
@@ -77747,7 +77747,7 @@
     {
         "endpoint": "wp-config.bak",
         "method": "GET",
-        "occurences": 25
+        "occurences": 26
     },
     {
         "endpoint": ".git\/logs\/refs\/heads\/main",
@@ -77782,7 +77782,7 @@
     {
         "endpoint": "wp-config.old",
         "method": "GET",
-        "occurences": 73
+        "occurences": 74
     },
     {
         "endpoint": ".env.backup17",
@@ -77857,7 +77857,7 @@
     {
         "endpoint": "env-config.js",
         "method": "GET",
-        "occurences": 46
+        "occurences": 47
     },
     {
         "endpoint": "runtime~main.js",
@@ -77922,12 +77922,12 @@
     {
         "endpoint": "runtime-config.js",
         "method": "GET",
-        "occurences": 72
+        "occurences": 73
     },
     {
         "endpoint": "config.php.old",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "_next\/static\/chunks\/1.js",
@@ -77967,7 +77967,7 @@
     {
         "endpoint": "configuration.php.bak",
         "method": "GET",
-        "occurences": 51
+        "occurences": 52
     },
     {
         "endpoint": "cgi\/phpinfo.php",
@@ -78017,7 +78017,7 @@
     {
         "endpoint": "config.php~",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "static\/js\/2.chunk.js",
@@ -78027,7 +78027,7 @@
     {
         "endpoint": "sites\/default\/settings.php.bak",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "static\/js\/runtime-main.js",
@@ -79892,7 +79892,7 @@
     {
         "endpoint": "cpanel\/phpinfo.php",
         "method": "GET",
-        "occurences": 63
+        "occurences": 65
     },
     {
         "endpoint": "settings\/local.py",
@@ -79937,12 +79937,12 @@
     {
         "endpoint": ".credentials",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "secret.json",
         "method": "GET",
-        "occurences": 19
+        "occurences": 20
     },
     {
         "endpoint": "application.yaml",
@@ -80047,7 +80047,7 @@
     {
         "endpoint": ".env_bak",
         "method": "GET",
-        "occurences": 19
+        "occurences": 20
     },
     {
         "endpoint": "env.list",
@@ -80122,7 +80122,7 @@
     {
         "endpoint": ".env_example",
         "method": "GET",
-        "occurences": 24
+        "occurences": 25
     },
     {
         "endpoint": "config\/settings.ini",
@@ -80157,7 +80157,7 @@
     {
         "endpoint": "config.php.save",
         "method": "GET",
-        "occurences": 22
+        "occurences": 23
     },
     {
         "endpoint": "aws-credentials.txt",
@@ -80172,7 +80172,7 @@
     {
         "endpoint": ".aws\/credentials.bak",
         "method": "GET",
-        "occurences": 53
+        "occurences": 54
     },
     {
         "endpoint": ".aws\/credentials\/admin\/.env",
@@ -80217,7 +80217,7 @@
     {
         "endpoint": ".env.back",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": ".env.bkp",
@@ -80232,7 +80232,7 @@
     {
         "endpoint": ".env.email",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": ".env.hidden",
@@ -80252,7 +80252,7 @@
     {
         "endpoint": ".env.uat",
         "method": "GET",
-        "occurences": 112
+        "occurences": 115
     },
     {
         "endpoint": ".env_aws",
@@ -80262,7 +80262,7 @@
     {
         "endpoint": ".env_copy",
         "method": "GET",
-        "occurences": 60
+        "occurences": 61
     },
     {
         "endpoint": ".env_private",
@@ -80952,7 +80952,7 @@
     {
         "endpoint": "aws.env.json",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "aws-ses.json",
@@ -81127,7 +81127,7 @@
     {
         "endpoint": "var\/task\/amplify.yaml",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "app\/amplify.yml",
@@ -81172,22 +81172,22 @@
     {
         "endpoint": "var\/www\/.env",
         "method": "GET",
-        "occurences": 87
+        "occurences": 88
     },
     {
         "endpoint": "var\/www\/html\/.env",
         "method": "GET",
-        "occurences": 84
+        "occurences": 85
     },
     {
         "endpoint": "opt\/.env",
         "method": "GET",
-        "occurences": 59
+        "occurences": 60
     },
     {
         "endpoint": "srv\/.env",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": ".git\/logs\/refs\/remotes\/origin\/master",
@@ -82327,7 +82327,7 @@
     {
         "endpoint": ".env.sh",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "ch2-mytodo\/.env",
@@ -83167,7 +83167,7 @@
     {
         "endpoint": "aws-credentials",
         "method": "GET",
-        "occurences": 25
+        "occurences": 26
     },
     {
         "endpoint": "%20rel=nofollow",
@@ -83292,7 +83292,7 @@
     {
         "endpoint": ".pypirc",
         "method": "GET",
-        "occurences": 57
+        "occurences": 58
     },
     {
         "endpoint": ".ssh\/id_rsa.pub",
@@ -87202,7 +87202,7 @@
     {
         "endpoint": "trace.axd",
         "method": "GET",
-        "occurences": 36
+        "occurences": 37
     },
     {
         "endpoint": ".well-known\/stripe.txt",
@@ -87757,7 +87757,7 @@
     {
         "endpoint": "secrets.yaml",
         "method": "GET",
-        "occurences": 69
+        "occurences": 70
     },
     {
         "endpoint": "src\/config\/.env",
@@ -87852,12 +87852,12 @@
     {
         "endpoint": "credentials.yml",
         "method": "GET",
-        "occurences": 29
+        "occurences": 30
     },
     {
         "endpoint": "aws_credentials",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "s3.json",
@@ -87957,7 +87957,7 @@
     {
         "endpoint": "npm-debug.log",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": "yarn-error.log",
@@ -88067,7 +88067,7 @@
     {
         "endpoint": "redis.conf",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "redis.yml",
@@ -88092,7 +88092,7 @@
     {
         "endpoint": "filezilla.xml",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "ftp.txt",
@@ -88692,7 +88692,7 @@
     {
         "endpoint": ".elasticbeanstalk\/config.yml",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": ".elasticbeanstalk\/credentials",
@@ -88772,7 +88772,7 @@
     {
         "endpoint": "awsconfig.json",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "stripe_api_key.txt",
@@ -89322,7 +89322,7 @@
     {
         "endpoint": "backup.tgz",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "prod_backup.sql",
@@ -90167,7 +90167,7 @@
     {
         "endpoint": "app.config",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "archive.php",
@@ -90622,12 +90622,12 @@
     {
         "endpoint": ".env.yml",
         "method": "GET",
-        "occurences": 63
+        "occurences": 64
     },
     {
         "endpoint": ".env.yaml",
         "method": "GET",
-        "occurences": 63
+        "occurences": 64
     },
     {
         "endpoint": ".env.xml",
@@ -90657,7 +90657,7 @@
     {
         "endpoint": ".env.local.php",
         "method": "GET",
-        "occurences": 16
+        "occurences": 18
     },
     {
         "endpoint": ".env.local.py",
@@ -90682,7 +90682,7 @@
     {
         "endpoint": ".env.production.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.production.py",
@@ -90907,7 +90907,7 @@
     {
         "endpoint": "credentials.yaml",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": "credentials.ini",
@@ -92067,7 +92067,7 @@
     {
         "endpoint": "wp-admin\/css\/colors\/light",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "wp-content\/themes\/theme-check\/main.php",
@@ -93217,7 +93217,7 @@
     {
         "endpoint": "erp\/.env",
         "method": "GET",
-        "occurences": 77
+        "occurences": 80
     },
     {
         "endpoint": "erp\/.env",
@@ -93252,7 +93252,7 @@
     {
         "endpoint": "sendgrid\/.env",
         "method": "GET",
-        "occurences": 71
+        "occurences": 73
     },
     {
         "endpoint": "shared\/\/\/\/.env",
@@ -93292,7 +93292,7 @@
     {
         "endpoint": "settings.xml",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": "users\/.env",
@@ -93302,7 +93302,7 @@
     {
         "endpoint": ".env.server",
         "method": "GET",
-        "occurences": 11
+        "occurences": 13
     },
     {
         "endpoint": "application-prod.yml",
@@ -95467,7 +95467,7 @@
     {
         "endpoint": "app_dev.php",
         "method": "GET",
-        "occurences": 26
+        "occurences": 27
     },
     {
         "endpoint": "_profiler\/app_dev\/phpinfo",
@@ -96007,7 +96007,7 @@
     {
         "endpoint": "localhost.key",
         "method": "GET",
-        "occurences": 61
+        "occurences": 62
     },
     {
         "endpoint": "LocalSettings.php",
@@ -96207,7 +96207,7 @@
     {
         "endpoint": "appspec.yml",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "app\/config.py",
@@ -97107,12 +97107,12 @@
     {
         "endpoint": "_environment",
         "method": "GET",
-        "occurences": 64
+        "occurences": 66
     },
     {
         "endpoint": "webroot\/index.php\/_environment",
         "method": "GET",
-        "occurences": 64
+        "occurences": 66
     },
     {
         "endpoint": "development\/info.php",
@@ -97122,7 +97122,7 @@
     {
         "endpoint": "old\/phpinfo.php",
         "method": "GET",
-        "occurences": 69
+        "occurences": 71
     },
     {
         "endpoint": "vendor\/.git\/config",
@@ -97212,7 +97212,7 @@
     {
         "endpoint": "node\/.env",
         "method": "GET",
-        "occurences": 69
+        "occurences": 71
     },
     {
         "endpoint": "storage\/.env.production",
@@ -97652,7 +97652,7 @@
     {
         "endpoint": "config.toml",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "home\/.aws\/credentials",
@@ -97922,7 +97922,7 @@
     {
         "endpoint": ".env.ci",
         "method": "GET",
-        "occurences": 87
+        "occurences": 90
     },
     {
         "endpoint": ".env.release",
@@ -98337,7 +98337,7 @@
     {
         "endpoint": ".env-config.js",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "phpinfo\/info.php",
@@ -98347,7 +98347,7 @@
     {
         "endpoint": "campaign\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "staff\/.env",
@@ -98522,7 +98522,7 @@
     {
         "endpoint": "app-config.json",
         "method": "GET",
-        "occurences": 40
+        "occurences": 41
     },
     {
         "endpoint": "assets\/images\/icon-vpnweb.ico",
@@ -98942,7 +98942,7 @@
     {
         "endpoint": ".git\/config",
         "method": "HEAD",
-        "occurences": 5
+        "occurences": 7
     },
     {
         "endpoint": "wp-cxx.php",
@@ -99052,7 +99052,7 @@
     {
         "endpoint": "shadow-bot.php",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "zxcs.php",
@@ -99262,7 +99262,7 @@
     {
         "endpoint": ".anthropic\/config.json",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": ".claude\/settings.json",
@@ -99277,7 +99277,7 @@
     {
         "endpoint": ".continue\/config.json",
         "method": "GET",
-        "occurences": 34
+        "occurences": 35
     },
     {
         "endpoint": ".llm\/keys.json",
@@ -100407,7 +100407,7 @@
     {
         "endpoint": ".env.qa",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "config\/payments.php",
@@ -100897,7 +100897,7 @@
     {
         "endpoint": ".env.vercel",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": ".env.netlify",
@@ -102622,7 +102622,7 @@
     {
         "endpoint": ".env.production.bak",
         "method": "GET",
-        "occurences": 47
+        "occurences": 48
     },
     {
         "endpoint": "api\/v1\/env",
@@ -103192,147 +103192,147 @@
     {
         "endpoint": ".env.preprod",
         "method": "GET",
-        "occurences": 122
+        "occurences": 125
     },
     {
         "endpoint": "core\/Database\/.env",
         "method": "GET",
-        "occurences": 14
+        "occurences": 16
     },
     {
         "endpoint": "release\/.env",
         "method": "GET",
-        "occurences": 64
+        "occurences": 66
     },
     {
         "endpoint": "releases\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "joomla\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "gateway\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "microservice\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "scripts\/.env",
         "method": "GET",
-        "occurences": 108
+        "occurences": 110
     },
     {
         "endpoint": "nest\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "email\/.env",
         "method": "GET",
-        "occurences": 64
+        "occurences": 66
     },
     {
         "endpoint": "smtp\/.env",
         "method": "GET",
-        "occurences": 62
+        "occurences": 64
     },
     {
         "endpoint": "mailing\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "notifications\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "notify\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "sender\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "newsletter\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "ses\/.env",
         "method": "GET",
-        "occurences": 64
+        "occurences": 67
     },
     {
         "endpoint": "sparkpost\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "postmark\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "mailgun\/.env",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "mandrill\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "mailjet\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "brevo\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "transactional\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "bulk\/.env",
         "method": "GET",
-        "occurences": 60
+        "occurences": 62
     },
     {
         "endpoint": "mail\/phpinfo.php",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "hosting\/phpinfo.php",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "webmail\/phpinfo.php",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "smtp\/phpinfo.php",
         "method": "GET",
-        "occurences": 61
+        "occurences": 63
     },
     {
         "endpoint": "creds.php",
@@ -103867,7 +103867,7 @@
     {
         "endpoint": "_netrc",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": ".config\/gh\/hosts.yml",
@@ -104052,7 +104052,7 @@
     {
         "endpoint": "assets\/..\/.env",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "actuator\/env\/aws",
@@ -104312,7 +104312,7 @@
     {
         "endpoint": ".config\/gcloud\/application_default_credentials.json",
         "method": "GET",
-        "occurences": 99
+        "occurences": 100
     },
     {
         "endpoint": "api\/v1\/namespaces\/staging\/secrets",
@@ -104497,7 +104497,7 @@
     {
         "endpoint": ".env2",
         "method": "GET",
-        "occurences": 55
+        "occurences": 56
     },
     {
         "endpoint": "bootstrap\/.env",
@@ -104522,7 +104522,7 @@
     {
         "endpoint": "yii\/.env",
         "method": "GET",
-        "occurences": 50
+        "occurences": 51
     },
     {
         "endpoint": "laravel5\/.env",
@@ -104542,7 +104542,7 @@
     {
         "endpoint": "bin\/.env",
         "method": "GET",
-        "occurences": 50
+        "occurences": 51
     },
     {
         "endpoint": "sbin\/.env",
@@ -104592,7 +104592,7 @@
     {
         "endpoint": "cd\/.env",
         "method": "GET",
-        "occurences": 49
+        "occurences": 50
     },
     {
         "endpoint": "gitlab\/.env",
@@ -104672,12 +104672,12 @@
     {
         "endpoint": "job\/.env",
         "method": "GET",
-        "occurences": 51
+        "occurences": 52
     },
     {
         "endpoint": "uat\/.env",
         "method": "GET",
-        "occurences": 50
+        "occurences": 51
     },
     {
         "endpoint": "config\/app\/.env",
@@ -104707,7 +104707,7 @@
     {
         "endpoint": "configprops",
         "method": "GET",
-        "occurences": 14
+        "occurences": 15
     },
     {
         "endpoint": "storage\/app\/..\/..\/.env",
@@ -105462,7 +105462,7 @@
     {
         "endpoint": "site\/all\/libraries\/mailchimp\/.env",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "wp-slss.php",
@@ -105772,7 +105772,7 @@
     {
         "endpoint": "application.config.php",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "host-phpinfo.php",
@@ -105857,7 +105857,7 @@
     {
         "endpoint": ".env.local.save",
         "method": "GET",
-        "occurences": 9
+        "occurences": 11
     },
     {
         "endpoint": ".env.production.backup",
@@ -105867,7 +105867,7 @@
     {
         "endpoint": ".env.local.old",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": ".env.production.save",
@@ -105877,7 +105877,7 @@
     {
         "endpoint": ".env.local.bak",
         "method": "GET",
-        "occurences": 12
+        "occurences": 14
     },
     {
         "endpoint": ".env.production.old",
@@ -105887,17 +105887,17 @@
     {
         "endpoint": ".env.local.backup",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": ".env.local.copy",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": ".env.local.swp",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": ".env.production.orig",
@@ -105912,12 +105912,12 @@
     {
         "endpoint": ".env.local~",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": ".env.local.orig",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "swagger%2ejson",
@@ -106212,7 +106212,7 @@
     {
         "endpoint": "application_default_credentials.json",
         "method": "GET",
-        "occurences": 64
+        "occurences": 65
     },
     {
         "endpoint": "key.json",
@@ -106717,7 +106717,7 @@
     {
         "endpoint": "2020\/.env",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "testing\/.env",
@@ -106737,12 +106737,12 @@
     {
         "endpoint": "1.sql",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "dbdump.sql",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "naamloos_db.sql",
@@ -106752,7 +106752,7 @@
     {
         "endpoint": "sql.sql",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": "temp.sql",
@@ -106767,22 +106767,22 @@
     {
         "endpoint": "www.sql",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "wp-content\/uploads\/dump.sql",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "wp-content\/uploads\/backup.sql",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "wp-content\/uploads\/database.sql",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "wp-content\/uploads\/naamloos.sql",
@@ -107052,7 +107052,7 @@
     {
         "endpoint": "firebase-config.json",
         "method": "GET",
-        "occurences": 48
+        "occurences": 49
     },
     {
         "endpoint": "gcloud-service-key.json",
@@ -107337,12 +107337,12 @@
     {
         "endpoint": ".env.php.bak",
         "method": "GET",
-        "occurences": 56
+        "occurences": 57
     },
     {
         "endpoint": "config.json.save",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "aaf.php",
@@ -107422,7 +107422,7 @@
     {
         "endpoint": "firebase-debug.log",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "server\/laravel\/.env",
@@ -107567,7 +107567,7 @@
     {
         "endpoint": "firebase-credentials.json",
         "method": "GET",
-        "occurences": 68
+        "occurences": 69
     },
     {
         "endpoint": "client_secret.json",
@@ -108552,7 +108552,7 @@
     {
         "endpoint": "blogs\/media\/media\/cache.php",
         "method": "GET",
-        "occurences": 15
+        "occurences": 16
     },
     {
         "endpoint": "cache\/logs\/logs\/cache.php",
@@ -108582,7 +108582,7 @@
     {
         "endpoint": ".env.prod.bak",
         "method": "GET",
-        "occurences": 35
+        "occurences": 36
     },
     {
         "endpoint": "backend\/api\/.env",
@@ -108687,7 +108687,7 @@
     {
         "endpoint": "cgi-bin\/cgi-bin\/cgi-bin\/cgi-bin\/cache.php",
         "method": "GET",
-        "occurences": 37
+        "occurences": 38
     },
     {
         "endpoint": "___proxy_subdomain_whm\/openid_connect\/cpanelid",
@@ -108807,7 +108807,7 @@
     {
         "endpoint": "docker-compose.production.yml",
         "method": "GET",
-        "occurences": 45
+        "occurences": 46
     },
     {
         "endpoint": "jenkins\/Jenkinsfile",
@@ -109337,7 +109337,7 @@
     {
         "endpoint": ".config\/gcloud\/credentials.db",
         "method": "GET",
-        "occurences": 57
+        "occurences": 58
     },
     {
         "endpoint": "api\/parameters.yml",
@@ -109802,7 +109802,7 @@
     {
         "endpoint": "service-account-credentials.json",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "service-account-file.json",
@@ -109812,7 +109812,7 @@
     {
         "endpoint": "serviceAccountCredentials.json",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "google_service_app.json",
@@ -110807,7 +110807,7 @@
     {
         "endpoint": "shadow.php",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "wgvsn.php",
@@ -110942,7 +110942,7 @@
     {
         "endpoint": "WWWROOT.zip",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "sites.bak",
@@ -111457,7 +111457,7 @@
     {
         "endpoint": "ecosystem.config.js",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "storage\/framework\/.env",
@@ -111777,7 +111777,7 @@
     {
         "endpoint": "aws-credentials.php",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "aman.php",
@@ -113007,27 +113007,27 @@
     {
         "endpoint": ".env.fly",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": ".env.railway",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": ".env.render",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": ".env.supabase",
         "method": "GET",
-        "occurences": 39
+        "occurences": 40
     },
     {
         "endpoint": ".env.neon",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "admin\/assets\/uploadify\/uploadify.css",
@@ -113237,7 +113237,7 @@
     {
         "endpoint": ".git\/HEAD",
         "method": "HEAD",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "client_secret.json",
@@ -113252,12 +113252,12 @@
     {
         "endpoint": ".npmrc",
         "method": "HEAD",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "config.yaml",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": ".dev.vars",
@@ -113272,12 +113272,12 @@
     {
         "endpoint": ".env.production",
         "method": "HEAD",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".env.save",
         "method": "HEAD",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.test",
@@ -113287,7 +113287,7 @@
     {
         "endpoint": ".env.backup",
         "method": "HEAD",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "secrets.json",
@@ -113332,7 +113332,7 @@
     {
         "endpoint": "config.yml",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".env.dist",
@@ -113557,12 +113557,12 @@
     {
         "endpoint": "host.key",
         "method": "GET",
-        "occurences": 60
+        "occurences": 61
     },
     {
         "endpoint": "privatekey.key",
         "method": "GET",
-        "occurences": 60
+        "occurences": 61
     },
     {
         "endpoint": "private-key",
@@ -113572,7 +113572,7 @@
     {
         "endpoint": "key.pem",
         "method": "GET",
-        "occurences": 107
+        "occurences": 108
     },
     {
         "endpoint": "ssl\/server.key",
@@ -113597,7 +113597,7 @@
     {
         "endpoint": ".config\/anthropic\/credentials\/default.json",
         "method": "GET",
-        "occurences": 28
+        "occurences": 29
     },
     {
         "endpoint": ".hermes\/.env",
@@ -113607,7 +113607,7 @@
     {
         "endpoint": ".codex\/config.toml",
         "method": "GET",
-        "occurences": 26
+        "occurences": 27
     },
     {
         "endpoint": ".hermes\/config.yaml",
@@ -113682,7 +113682,7 @@
     {
         "endpoint": "config.json.php",
         "method": "GET",
-        "occurences": 26
+        "occurences": 27
     },
     {
         "endpoint": "2PJcpMFsD8B.php",
@@ -113817,7 +113817,7 @@
     {
         "endpoint": "..%252f.env",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "%5c.env.local",
@@ -115797,7 +115797,7 @@
     {
         "endpoint": "amplifyconfiguration.json",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "awsconfiguration.json",
@@ -118597,7 +118597,7 @@
     {
         "endpoint": ".dockercfg",
         "method": "GET",
-        "occurences": 63
+        "occurences": 64
     },
     {
         "endpoint": "pDPTEa.php",
@@ -120202,7 +120202,7 @@
     {
         "endpoint": ".idea\/deployment.xml",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": ".remote-sync.json",
@@ -120237,7 +120237,7 @@
     {
         "endpoint": "html.zip",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "files.zip",
@@ -120302,7 +120302,7 @@
     {
         "endpoint": ".editorconfig",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "ansible.cfg",
@@ -121057,7 +121057,7 @@
     {
         "endpoint": ".azure\/accessTokens.json",
         "method": "GET",
-        "occurences": 47
+        "occurences": 48
     },
     {
         "endpoint": "creds.json",
@@ -121127,7 +121127,7 @@
     {
         "endpoint": ".aws\/credentials.old",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "aws\/.env.production",
@@ -121507,7 +121507,7 @@
     {
         "endpoint": "wp-json\/batch\/v1",
         "method": "GET",
-        "occurences": 83
+        "occurences": 84
     },
     {
         "endpoint": "z9x8c7v6b5-debug-trigger-docmock.de",
@@ -121832,7 +121832,7 @@
     {
         "endpoint": ".env.anthropic",
         "method": "GET",
-        "occurences": 37
+        "occurences": 38
     },
     {
         "endpoint": "@fs\/root\/.azure\/credentials",
@@ -122042,7 +122042,7 @@
     {
         "endpoint": "bigdump.php",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "site2.php",
@@ -122212,17 +122212,17 @@
     {
         "endpoint": "wp-content\/plugins\/plugins\/cache.php",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "assets\/images\/images\/cache.php",
         "method": "GET",
-        "occurences": 16
+        "occurences": 17
     },
     {
         "endpoint": "cache\/cache\/cache.php",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": "autoload-mb1mb1.php",
@@ -123427,7 +123427,7 @@
     {
         "endpoint": "terraform.tfvars.json",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "terraform.auto.tfvars",
@@ -123572,7 +123572,7 @@
     {
         "endpoint": "buildspec.yml",
         "method": "GET",
-        "occurences": 19
+        "occurences": 20
     },
     {
         "endpoint": "buildspec.yaml",
@@ -123632,7 +123632,7 @@
     {
         "endpoint": ".chalice\/config.json",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".chalice\/deployed\/dev.json",
@@ -127887,7 +127887,7 @@
     {
         "endpoint": "claude_desktop_config.json",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": "screenshot",
@@ -129177,7 +129177,7 @@
     {
         "endpoint": ".my.cnf",
         "method": "GET",
-        "occurences": 47
+        "occurences": 48
     },
     {
         "endpoint": "GoogleService-Info.plist",
@@ -130217,7 +130217,7 @@
     {
         "endpoint": ".env.staging.local",
         "method": "GET",
-        "occurences": 60
+        "occurences": 61
     },
     {
         "endpoint": ".env.tpl",
@@ -130732,7 +130732,7 @@
     {
         "endpoint": "env.development.js",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "env.stage.js",
@@ -130742,7 +130742,7 @@
     {
         "endpoint": "env.production.js",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": "gemini.env",
@@ -131507,17 +131507,17 @@
     {
         "endpoint": "backups.zip",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "htdocs.zip",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "app.zip",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "wp-content\/database.sql",
@@ -131527,7 +131527,7 @@
     {
         "endpoint": "backups\/database.sql",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "2026.zip",
@@ -131947,7 +131947,7 @@
     {
         "endpoint": ".netrc",
         "method": "HEAD",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".cursor\/mcp.json",
@@ -132442,7 +132442,7 @@
     {
         "endpoint": "CVS\/Root",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "core-cloud-config.yml",
@@ -132452,7 +132452,7 @@
     {
         "endpoint": "_darcs\/prefs\/binaries",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "dashboard\/env-config.js",
@@ -133062,7 +133062,7 @@
     {
         "endpoint": ".wp-env.json",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "webpack.mix.js",
@@ -138382,22 +138382,22 @@
     {
         "endpoint": ".smtp.env",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": ".mail.env",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "aws_credentials.ini",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "config.ts",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": "config\/config.inc.php",
@@ -138422,12 +138422,12 @@
     {
         "endpoint": ".esmtprc",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": ".env_hidden",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "server\/config.js",
@@ -138437,7 +138437,7 @@
     {
         "endpoint": "web.config.bak",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "config\/server.js",
@@ -140782,7 +140782,7 @@
     {
         "endpoint": ".gem\/credentials",
         "method": "GET",
-        "occurences": 17
+        "occurences": 18
     },
     {
         "endpoint": ".config\/git\/config",
@@ -140922,7 +140922,7 @@
     {
         "endpoint": "production.env.example",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "controller.js",
@@ -140952,22 +140952,22 @@
     {
         "endpoint": ".chef\/config.rb",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".circleci\/ssh-config",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".composer-auth.json",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".config.php.swp",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".config\/digitalocean\/credentials",
@@ -140977,12 +140977,12 @@
     {
         "endpoint": ".config\/gcloud\/access_tokens.db",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": ".config\/gcloud\/configurations\/config_default",
         "method": "GET",
-        "occurences": 12
+        "occurences": 13
     },
     {
         "endpoint": ".config\/karma.conf.js",
@@ -140992,12 +140992,12 @@
     {
         "endpoint": ".config\/sftp.json",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".cpbackup-exclude.conf",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".dbeaver\/data-sources.json",
@@ -141007,7 +141007,7 @@
     {
         "endpoint": ".flowconfig",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".github\/renovate.json",
@@ -141037,12 +141037,12 @@
     {
         "endpoint": ".irb_history",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".m2\/settings.xml",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": ".mongorc.js",
@@ -141057,7 +141057,7 @@
     {
         "endpoint": ".nuget\/nuget.config",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": ".nuget\/packages.config",
@@ -141077,7 +141077,7 @@
     {
         "endpoint": ".psql_history",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": ".putty\/my.ppk",
@@ -141087,7 +141087,7 @@
     {
         "endpoint": ".python_history",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".rediscli_history",
@@ -141172,7 +141172,7 @@
     {
         "endpoint": "NuGet.Config",
         "method": "GET",
-        "occurences": 11
+        "occurences": 12
     },
     {
         "endpoint": "OA_HTML\/bin\/sqlnet.log",
@@ -141477,7 +141477,7 @@
     {
         "endpoint": "authorized_keys",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "autoconfig",
@@ -141557,12 +141557,12 @@
     {
         "endpoint": "config.php.txt",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "config.properties.bak",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "config\/auth.json",
@@ -141602,7 +141602,7 @@
     {
         "endpoint": "config\/runtime-env.js",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "config\/security.yml",
@@ -141647,7 +141647,7 @@
     {
         "endpoint": "cpanel.config",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "cpbackup-exclude.conf",
@@ -141717,7 +141717,7 @@
     {
         "endpoint": "development.log",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "development\/auth.json",
@@ -141947,12 +141947,12 @@
     {
         "endpoint": "logs\/development.log",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "logs\/production.log",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "matomo\/.travis.yml",
@@ -142027,7 +142027,7 @@
     {
         "endpoint": "production.log",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "production\/auth.json",
@@ -142272,7 +142272,7 @@
     {
         "endpoint": "var\/log\/debug.log",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "variables.tfvars",
@@ -142512,12 +142512,12 @@
     {
         "endpoint": "config_dev.php",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "2021\/.env",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "x-magento-init",
@@ -142542,7 +142542,7 @@
     {
         "endpoint": "ai\/.env",
         "method": "GET",
-        "occurences": 46
+        "occurences": 47
     },
     {
         "endpoint": "infra\/.env",
@@ -142797,17 +142797,17 @@
     {
         "endpoint": "config.prod.ini",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".env.development.example",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".env.build",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "backend\/constant.js",
@@ -142822,12 +142822,12 @@
     {
         "endpoint": "user-config.json",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "parseable-env-secret",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "back-api\/.env",
@@ -142837,7 +142837,7 @@
     {
         "endpoint": ".env.suspected",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "1ac.php",
@@ -143622,17 +143622,17 @@
     {
         "endpoint": ".envrc.sample",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".env.int",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".env-dev",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "wp-content\/plugins\/neoncore-themes\/O\/SrHD3odefault.php",
@@ -165902,7 +165902,7 @@
     {
         "endpoint": ".env.ollama",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "config\/appsettings.Production.json",
@@ -167792,7 +167792,7 @@
     {
         "endpoint": ".dbeaver\/credentials-config.json",
         "method": "GET",
-        "occurences": 42
+        "occurences": 43
     },
     {
         "endpoint": ".cargo\/credentials.toml",
@@ -168247,12 +168247,12 @@
     {
         "endpoint": "bak\/.env",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": ".env\/.env",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "build\/assets\/DSharpPlus%20is%20a%20.NET%20Standard%20library%20for%20making%20bots%20using%20the%20Discord%20API.%20It%20started%20of%20as%20a%20continuation%20of%20DiscordSharp,%20but%20has%20since%20become%20much%20better%20than%20its%20predecessor.",
@@ -169557,7 +169557,7 @@
     {
         "endpoint": "config.prod.json",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "js\/config.json",
@@ -169572,7 +169572,7 @@
     {
         "endpoint": "config.production.json",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "app.config.json",
@@ -169587,12 +169587,12 @@
     {
         "endpoint": "config.development.json",
         "method": "GET",
-        "occurences": 6
+        "occurences": 7
     },
     {
         "endpoint": "config.dev.json",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": "react\/config.json",
@@ -170037,7 +170037,7 @@
     {
         "endpoint": "config.php.swp",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".config.json.swp",
@@ -170147,7 +170147,7 @@
     {
         "endpoint": "terraform.tfvars",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "oauth-private.key",
@@ -170162,12 +170162,12 @@
     {
         "endpoint": "local_settings.py",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "settings.py",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "settings\/production.py",
@@ -170187,7 +170187,7 @@
     {
         "endpoint": "appsettings.json",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "storage\/logs\/laravel.log",
@@ -170602,7 +170602,7 @@
     {
         "endpoint": ".env.swp",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".docker\/daemon.json",
@@ -171102,7 +171102,7 @@
     {
         "endpoint": "composer.json",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".well-known\/acme-challenge",
@@ -171352,7 +171352,7 @@
     {
         "endpoint": ".env.development",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": ".env.1",
@@ -171402,7 +171402,7 @@
     {
         "endpoint": ".gitlab-ci.yml",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".circleci\/config.yml",
@@ -171462,7 +171462,7 @@
     {
         "endpoint": ".terraform\/terraform.tfstate",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "Jenkinsfile",
@@ -171577,7 +171577,7 @@
     {
         "endpoint": "docker-compose.yml",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "config\/settings.json",
@@ -171617,7 +171617,7 @@
     {
         "endpoint": ".github\/workflows\/deploy.yml",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "ui\/vault",
@@ -171632,7 +171632,7 @@
     {
         "endpoint": ".github\/workflows\/ci.yml",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".claude\/CLAUDE.md",
@@ -171642,7 +171642,7 @@
     {
         "endpoint": ".pypirc",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": ".github\/workflows\/build.yml",
@@ -171662,7 +171662,7 @@
     {
         "endpoint": ".ssh\/id_rsa",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "streamlit_app.py",
@@ -171712,7 +171712,7 @@
     {
         "endpoint": "auth.json",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": ".streamlit\/config.toml",
@@ -171772,7 +171772,7 @@
     {
         "endpoint": ".git-credentials",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "storage\/app",
@@ -171802,7 +171802,7 @@
     {
         "endpoint": "id_rsa",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": ".claude\/settings.local.json",
@@ -171947,7 +171947,7 @@
     {
         "endpoint": ".env.example",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "lumen\/bootstrap\/.env",
@@ -172702,7 +172702,7 @@
     {
         "endpoint": "Makefile",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "current\/.env",
@@ -172852,7 +172852,7 @@
     {
         "endpoint": "package.json",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "api\/v1\/flows",
@@ -174087,7 +174087,7 @@
     {
         "endpoint": "firebase.json",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".firebaserc",
@@ -178577,7 +178577,7 @@
     {
         "endpoint": "credentials",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "charts\/values.yaml",
@@ -178657,7 +178657,7 @@
     {
         "endpoint": "id_rsa.pub",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".boto",
@@ -178792,7 +178792,7 @@
     {
         "endpoint": ".env.prod",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "auditevents",
@@ -179542,7 +179542,7 @@
     {
         "endpoint": ".env.staging",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "application.yml",
@@ -179567,7 +179567,7 @@
     {
         "endpoint": "credentials.json",
         "method": "HEAD",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "config\/services.php",
@@ -181507,7 +181507,7 @@
     {
         "endpoint": ".env.db",
         "method": "GET",
-        "occurences": 7
+        "occurences": 8
     },
     {
         "endpoint": ".env.dusk.local",
@@ -182042,17 +182042,17 @@
     {
         "endpoint": "wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "wp\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "wordpress\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "blog\/wp-includes\/js\/json2.js",
@@ -182062,22 +182062,22 @@
     {
         "endpoint": "new\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "old\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": "test\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 18
+        "occurences": 19
     },
     {
         "endpoint": ".env.local.example",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "httpdocs\/.env",
@@ -183677,7 +183677,7 @@
     {
         "endpoint": "assets\/ConfirmPassword-Oj58daC2.js",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "assets\/basedcord-k5wVpeua.js",
@@ -183697,7 +183697,7 @@
     {
         "endpoint": "assets\/GuestLayout-Dfyr5qxR.js",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "assets\/ResetPassword-DuGb1bRz.js",
@@ -183777,7 +183777,7 @@
     {
         "endpoint": "assets\/InputLabel-D33NnGkh.js",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "assets\/VerifyEmail-sSD147vg.js",
@@ -183827,7 +183827,7 @@
     {
         "endpoint": "assets\/TextInput-bgP06Eh_.js",
         "method": "GET",
-        "occurences": 8
+        "occurences": 9
     },
     {
         "endpoint": "build\/assets\/TextInput-bgP06Eh_.js.map",
@@ -184557,7 +184557,7 @@
     {
         "endpoint": "sql\/.env",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "2024\/.env",
@@ -184572,7 +184572,7 @@
     {
         "endpoint": "wp-content\/uploads\/.env",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "2025\/.env",
@@ -186022,7 +186022,7 @@
     {
         "endpoint": ".env.",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": ".windsurf\/mcp_config.json",
@@ -186857,7 +186857,7 @@
     {
         "endpoint": "BE\/.env",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "BackEnd\/config.js",
@@ -187277,12 +187277,12 @@
     {
         "endpoint": "2022\/.env",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "2023\/.env",
         "method": "GET",
-        "occurences": 5
+        "occurences": 6
     },
     {
         "endpoint": "2026\/.env",
@@ -189707,12 +189707,12 @@
     {
         "endpoint": ".env-backup",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".env-dist",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": ".env.hml",
@@ -192292,7 +192292,7 @@
     {
         "endpoint": "config.local.json",
         "method": "GET",
-        "occurences": 4
+        "occurences": 5
     },
     {
         "endpoint": "etc\/config.json",
@@ -192572,7 +192572,7 @@
     {
         "endpoint": ".env%20",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "seller.php",
@@ -192787,7 +192787,7 @@
     {
         "endpoint": "configuration.php.swp",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "web\/.env",
@@ -193002,7 +193002,7 @@
     {
         "endpoint": "google-credentials.json",
         "method": "HEAD",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".config\/boto\/credentials",
@@ -193697,242 +193697,242 @@
     {
         "endpoint": "robomongo.json",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "app\/etc\/env.php.bak",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "web.config.old",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "web.config.txt",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "recentservers.xml",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env;",
         "method": "GET",
-        "occurences": 3
+        "occurences": 5
     },
     {
         "endpoint": ".env.lc",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".envec2",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "configs",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.prd",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env_hlg",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env_dev",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env_prd",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "_.env.dev",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.debug",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "secrets.ts",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.behat",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "_.env.prod",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "slaabid.sql",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.compose",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "configs.json",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.example2",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "aws_config.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "dev_env.tfvars",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "credentials.ts",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "slaabid.fr.sql",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env-production",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "config.prod.js",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "test.config.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "ssh-config.json",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "example.env.txt",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.dev.example",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "aws_settings.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.example-local",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "config.staging.js",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "slaabid.fr_db.sql",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "aws_credentials.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.testing.example",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "aws_sdk_settings.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.heroku.example",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "database-config.json",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "fake-env-backup.txt",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.local.exported",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "terraform.tfvars.bak",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "wp-config.backup.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "wp-konfig.backup.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "aws_secret_config.php",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": ".env.production.example",
         "method": "GET",
-        "occurences": 3
+        "occurences": 4
     },
     {
         "endpoint": "pscan-724b0dae-nonexistent.txt",
@@ -195412,7 +195412,7 @@
     {
         "endpoint": "aws_config.properties",
         "method": "GET",
-        "occurences": 2
+        "occurences": 3
     },
     {
         "endpoint": "rvdgs.php",
@@ -203907,6 +203907,481 @@
     {
         "endpoint": "disabel.php",
         "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "info\/invite",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".vscode\/sftp.json",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".ftpconfig",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".vscode\/sftp.json.bak",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".vscode\/sftp.json~",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "sftp-config.json.bak",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "sftp-config.json.old",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "sftp-config.json~",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".env.swo",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".env.local.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".env.local.swo",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".env.production.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".env.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "app\/etc\/env.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".config.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "database.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".database.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "db.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".db.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "connection.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "settings.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".settings.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".configuration.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "LocalSettings.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "secrets.php.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".secrets.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "local_settings.py.swp",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/plugins\/jquery.filer\/php\/readme.txt",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/admin\/bower_components\/jquery.filer\/php\/readme.txt",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "static\/lib\/jquery-file-upload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/vendor\/jquery.filer\/php\/readme.txt",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "jquery.filer\/php\/readme.txt",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/js\/frontend\/jquery-file-upload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "jquery-file-upload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/app-assets\/data\/jquery-file-upload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "asset_admin\/assets\/plugins\/jquery-file-upload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "admin\/galerie\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "public\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "libraries\/jsupload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/global\/plugins\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/plugins\/js\/jquery-file-upload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/plugins\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "plugin\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "js\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "asset\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "js\/jquery-file-upload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "plugins\/js\/jquery-file-upload\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "libs\/kcfinder\/upload.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "media\/kcfinder\/upload.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "app\/webroot\/js\/kcfinder\/upload.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "app\/webroot\/kcfinder\/upload.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "application\/themes\/admin\/assets\/js\/kcfinder\/upload.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "plugins\/server\/php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "admin\/js\/kcfinder\/upload.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/scripts\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/plugins\/tinymce\/plugins\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "admin\/core\/kcfinder\/upload.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "public\/scripts\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "public\/js\/libraries\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "public\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "js\/fileManager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "resources\/plugins\/tiny_mce\/plugins\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "lib\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "cms\/tinymce\/filemanager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "resources\/js\/tinymce\/plugins\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "assets\/responsive_filemanager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "admin\/events\/lib\/external\/responsive_filemanager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "responsive_filemanager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "editor\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "admin\/responsive_filemanager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "cms\/vendor\/responsive_filemanager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "plugins\/responsive_filemanager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "arquivos\/javascript\/responsive_filemanager\/filemanager\/dialog.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".env.nope-9f3a2c",
+        "method": "GET",
+        "occurences": 2
+    },
+    {
+        "endpoint": ".env.nope-9f3a2c",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "wp-content\/themes\/.env",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".%2eenv",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "inc\/..\/.env",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "js\/..\/.env",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "css\/..\/.env",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "static\/..\/.env",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "images\/..\/.env",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "lib\/..\/.env",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".env%2e",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "uploads\/..\/.env",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "php\/index.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "_netrc",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "config\/database.yml",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "config\/secrets.yml",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "web.config",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "app.config",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "appsettings.Development.json",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "Dockerfile",
+        "method": "HEAD",
+        "occurences": 1
+    },
+    {
+        "endpoint": "serviceaccount.json",
+        "method": "HEAD",
         "occurences": 1
     }
 ]
