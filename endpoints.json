@@ -7,12 +7,12 @@
     {
         "endpoint": "wp-login.php",
         "method": "GET",
-        "occurences": 1828
+        "occurences": 1830
     },
     {
         "endpoint": ".well-known\/discord",
         "method": "GET",
-        "occurences": 606
+        "occurences": 607
     },
     {
         "endpoint": "\/wordpress",
@@ -5467,7 +5467,7 @@
     {
         "endpoint": ".env",
         "method": "GET",
-        "occurences": 2648
+        "occurences": 2649
     },
     {
         "endpoint": "wp-content",
@@ -5477,47 +5477,47 @@
     {
         "endpoint": "wordpress",
         "method": "HEAD",
-        "occurences": 667
+        "occurences": 668
     },
     {
         "endpoint": "wp",
         "method": "HEAD",
-        "occurences": 641
+        "occurences": 642
     },
     {
         "endpoint": "bc",
         "method": "HEAD",
-        "occurences": 402
+        "occurences": 403
     },
     {
         "endpoint": "bk",
         "method": "HEAD",
-        "occurences": 402
+        "occurences": 403
     },
     {
         "endpoint": "backup",
         "method": "HEAD",
-        "occurences": 633
+        "occurences": 634
     },
     {
         "endpoint": "old",
         "method": "HEAD",
-        "occurences": 638
+        "occurences": 639
     },
     {
         "endpoint": "new",
         "method": "HEAD",
-        "occurences": 634
+        "occurences": 635
     },
     {
         "endpoint": "main",
         "method": "HEAD",
-        "occurences": 430
+        "occurences": 431
     },
     {
         "endpoint": "home",
         "method": "HEAD",
-        "occurences": 423
+        "occurences": 424
     },
     {
         "endpoint": "go.php",
@@ -5612,7 +5612,7 @@
     {
         "endpoint": "shell.php",
         "method": "GET",
-        "occurences": 787
+        "occurences": 788
     },
     {
         "endpoint": "access.php",
@@ -6062,17 +6062,17 @@
     {
         "endpoint": "wp-admin\/css",
         "method": "GET",
-        "occurences": 386
+        "occurences": 387
     },
     {
         "endpoint": ".well-known",
         "method": "GET",
-        "occurences": 369
+        "occurences": 370
     },
     {
         "endpoint": "sites\/default\/files",
         "method": "GET",
-        "occurences": 275
+        "occurences": 276
     },
     {
         "endpoint": "admin\/controller\/extension\/extension",
@@ -6082,17 +6082,17 @@
     {
         "endpoint": "uploads",
         "method": "GET",
-        "occurences": 292
+        "occurences": 293
     },
     {
         "endpoint": "images",
         "method": "GET",
-        "occurences": 297
+        "occurences": 298
     },
     {
         "endpoint": "files",
         "method": "GET",
-        "occurences": 292
+        "occurences": 293
     },
     {
         "endpoint": "vendor\/phpunit\/phpunit\/src\/Util\/PHP\/eval-stdin.php",
@@ -8832,7 +8832,7 @@
     {
         "endpoint": "wp-content\/plugins\/hellopress\/wp_filemanager.php",
         "method": "GET",
-        "occurences": 1746
+        "occurences": 1747
     },
     {
         "endpoint": "wp-content\/plugins\/not\/includes\/about.php",
@@ -24752,7 +24752,7 @@
     {
         "endpoint": "shell",
         "method": "GET",
-        "occurences": 89
+        "occurences": 90
     },
     {
         "endpoint": "rce.php",
@@ -47272,12 +47272,12 @@
     {
         "endpoint": "webshell",
         "method": "GET",
-        "occurences": 79
+        "occurences": 82
     },
     {
         "endpoint": "webshell.php",
         "method": "GET",
-        "occurences": 83
+        "occurences": 85
     },
     {
         "endpoint": "elfinder\/connectors\/php\/connector.php",
@@ -131822,12 +131822,12 @@
     {
         "endpoint": "jobs",
         "method": "GET",
-        "occurences": 9
+        "occurences": 10
     },
     {
         "endpoint": "careers",
         "method": "GET",
-        "occurences": 10
+        "occurences": 11
     },
     {
         "endpoint": "locations",
@@ -182042,17 +182042,17 @@
     {
         "endpoint": "wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 22
+        "occurences": 24
     },
     {
         "endpoint": "wp\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 22
+        "occurences": 24
     },
     {
         "endpoint": "wordpress\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 22
+        "occurences": 24
     },
     {
         "endpoint": "blog\/wp-includes\/js\/json2.js",
@@ -182062,17 +182062,17 @@
     {
         "endpoint": "new\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 22
+        "occurences": 24
     },
     {
         "endpoint": "old\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 22
+        "occurences": 24
     },
     {
         "endpoint": "test\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 22
+        "occurences": 24
     },
     {
         "endpoint": ".env.local.example",
@@ -205792,7 +205792,7 @@
     {
         "endpoint": "href=%22https:\/\/naamloos.dev\/build\/assets\/app-7KgB_ahV.js%22",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "href=%22https:\/\/naamloos.dev\/build\/assets\/Home-BVGcLAcY.js%22",
