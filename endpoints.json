@@ -8402,7 +8402,7 @@
     {
         "endpoint": ".git\/config",
         "method": "GET",
-        "occurences": 1586
+        "occurences": 1588
     },
     {
         "endpoint": "wordpress",
@@ -8822,7 +8822,7 @@
     {
         "endpoint": "sitemap.xml",
         "method": "GET",
-        "occurences": 1169
+        "occurences": 1171
     },
     {
         "endpoint": "style.php",
@@ -9717,7 +9717,7 @@
     {
         "endpoint": ".vscode\/sftp.json",
         "method": "GET",
-        "occurences": 304
+        "occurences": 308
     },
     {
         "endpoint": "about",
@@ -9792,7 +9792,7 @@
     {
         "endpoint": ".git\/HEAD",
         "method": "GET",
-        "occurences": 513
+        "occurences": 514
     },
     {
         "endpoint": "database.sql",
@@ -9942,7 +9942,7 @@
     {
         "endpoint": "sftp-config.json",
         "method": "GET",
-        "occurences": 145
+        "occurences": 147
     },
     {
         "endpoint": ".env.base-distante",
@@ -47272,7 +47272,7 @@
     {
         "endpoint": "webshell",
         "method": "GET",
-        "occurences": 96
+        "occurences": 97
     },
     {
         "endpoint": "webshell.php",
@@ -67387,22 +67387,22 @@
     {
         "endpoint": "ftp\/accounts_ftp.json",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".vscode\/sftp.json.save",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".vscode\/sftp-config.save",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": ".vscode\/sftp-config~",
         "method": "GET",
-        "occurences": 1
+        "occurences": 2
     },
     {
         "endpoint": "build\/assets\/basedcord-CTXhpHU2.js%3E;",
@@ -107682,7 +107682,7 @@
     {
         "endpoint": ".well-known\/tdmrep.json",
         "method": "GET",
-        "occurences": 13
+        "occurences": 14
     },
     {
         "endpoint": "bitrix\/components\/bitrix\/catalog\/templates\/.default\/.parameterss.php",
@@ -182042,17 +182042,17 @@
     {
         "endpoint": "wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": "wp\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": "wordpress\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": "blog\/wp-includes\/js\/json2.js",
@@ -182062,17 +182062,17 @@
     {
         "endpoint": "new\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": "old\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": "test\/wp-includes\/js\/json2.js",
         "method": "GET",
-        "occurences": 30
+        "occurences": 31
     },
     {
         "endpoint": ".env.local.example",
@@ -206956,6 +206956,16 @@
     },
     {
         "endpoint": "wp-config-extra11.php",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".vscode\/sftp.json~",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": ".vscode\/sftp-config.json",
         "method": "GET",
         "occurences": 1
     }
