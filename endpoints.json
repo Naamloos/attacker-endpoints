@@ -5612,7 +5612,7 @@
     {
         "endpoint": "shell.php",
         "method": "GET",
-        "occurences": 813
+        "occurences": 817
     },
     {
         "endpoint": "access.php",
@@ -6037,12 +6037,12 @@
     {
         "endpoint": ".well-known\/openid-configuration",
         "method": "GET",
-        "occurences": 100
+        "occurences": 101
     },
     {
         "endpoint": ".well-known\/security.txt",
         "method": "GET",
-        "occurences": 180
+        "occurences": 181
     },
     {
         "endpoint": "security.txt",
@@ -6062,37 +6062,37 @@
     {
         "endpoint": "wp-admin\/css",
         "method": "GET",
-        "occurences": 395
+        "occurences": 396
     },
     {
         "endpoint": ".well-known",
         "method": "GET",
-        "occurences": 378
+        "occurences": 379
     },
     {
         "endpoint": "sites\/default\/files",
         "method": "GET",
-        "occurences": 281
+        "occurences": 282
     },
     {
         "endpoint": "admin\/controller\/extension\/extension",
         "method": "GET",
-        "occurences": 283
+        "occurences": 284
     },
     {
         "endpoint": "uploads",
         "method": "GET",
-        "occurences": 298
+        "occurences": 299
     },
     {
         "endpoint": "images",
         "method": "GET",
-        "occurences": 303
+        "occurences": 304
     },
     {
         "endpoint": "files",
         "method": "GET",
-        "occurences": 297
+        "occurences": 298
     },
     {
         "endpoint": "vendor\/phpunit\/phpunit\/src\/Util\/PHP\/eval-stdin.php",
@@ -8402,7 +8402,7 @@
     {
         "endpoint": ".git\/config",
         "method": "GET",
-        "occurences": 1695
+        "occurences": 1696
     },
     {
         "endpoint": "wordpress",
@@ -10282,7 +10282,7 @@
     {
         "endpoint": "sitemap_index.xml",
         "method": "GET",
-        "occurences": 91
+        "occurences": 93
     },
     {
         "endpoint": "vendor\/laravel-filemanager\/js\/script.js",
@@ -24752,7 +24752,7 @@
     {
         "endpoint": "shell",
         "method": "GET",
-        "occurences": 110
+        "occurences": 111
     },
     {
         "endpoint": "rce.php",
@@ -47277,7 +47277,7 @@
     {
         "endpoint": "webshell.php",
         "method": "GET",
-        "occurences": 101
+        "occurences": 102
     },
     {
         "endpoint": "elfinder\/connectors\/php\/connector.php",
@@ -167012,7 +167012,7 @@
     {
         "endpoint": "build\/assets\/lib-B8YK273q.js.map",
         "method": "GET",
-        "occurences": 23
+        "occurences": 24
     },
     {
         "endpoint": "build\/assets\/0,m.jsxs",
@@ -207406,6 +207406,11 @@
     },
     {
         "endpoint": "build\/assets\/Pages\/Welcome.tsx",
+        "method": "GET",
+        "occurences": 1
+    },
+    {
+        "endpoint": "build\/assets\/lib-B8YK273q.js",
         "method": "GET",
         "occurences": 1
     }
